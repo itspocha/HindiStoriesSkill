@@ -1,5 +1,5 @@
 ---
-description: Make a 45-56 s Hindi moral-story Short end to end (research -> script -> storyboard -> ElevenLabs voice -> render -> mix). Usage - /make-hindi-story Pyaasa Kauwa
+description: Make a 45-56 s Hindi moral-story Short end to end (research -> script -> storyboard -> voice (ElevenLabs or free) -> render -> mix). Usage - /make-hindi-story Pyaasa Kauwa
 ---
 
 Make video on hindi story -> {{input}}
@@ -11,7 +11,7 @@ Make video on hindi story -> {{input}}
 5. Write `script.json` per `rules/SCRIPT_RULES.md` (model it on `videos/02_pyaasa_kauwa/script.json`).
 6. Run `python kahani.py catalog`, then write `storyboard.json` per `rules/STORYBOARD_SPEC.md` (model it on `videos/03_do_billiyan/storyboard.json`), one beat per caption chunk.
 7. Run `python kahani.py check <folder>` until it prints `check OK`.
-8. Run `python kahani.py voice <folder>` (needs ELEVENLABS_API_KEY in .env).
+8. Run `python kahani.py voice <folder>` (ElevenLabs if ELEVENLABS_API_KEY is in .env, otherwise the free edge-tts Hindi voice).
 9. Run `python kahani.py preview <folder>`, open `contact.jpg`, fix any beat that looks wrong, preview again.
 10. Run `python kahani.py render <folder>` and `python kahani.py mix <folder>`.
 11. Write `post.md`, then report the paths of `final.mp4` and `final_phone.mp4`.

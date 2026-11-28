@@ -6,7 +6,8 @@ vertical Short** for an Indian audience:
 - cut-paper puppet animation (white cut edges, paper texture, split-pin joints) rendered by code, no AI images
 - the story is retold with a twist - *"पर सच्चाई तो ये है..."* - and tied to modern Indian life, funny, a new thing on
   screen every ~1.5 s
-- deep Hindi narration from **ElevenLabs** (one API call), word-synced **Hinglish captions** with one red word
+- deep Hindi narration from **ElevenLabs** (one API call) - or, with **no API key at all**, a **free** Microsoft neural
+  Hindi voice (edge-tts) - with word-synced **Hinglish captions** and one red word
 - synthesised Indian music bed (tanpura + bansuri + santoor), only a few action sounds, **-14 LUFS**
 - a closing **follow + share** phone animation like the big Shorts channels
 
@@ -27,6 +28,7 @@ and the agent researches the story, writes the script and storyboard, voices it,
 | 01 | [Imandar Lakadhara](videos/01_lakadhara/sample.mp4) | hand-coded story (`engine/stories/lakadhara.py`), free Chatterbox voice | the first pilot, river + office |
 | 02 | [Pyaasa Kauwa](videos/02_pyaasa_kauwa/sample.mp4) | hand-coded story (`engine/stories/kauwa.py`), ElevenLabs | 38 beats, "312 kankad", tape-phone CTA |
 | 03 | [Do Billiyan aur Bandar](videos/03_do_billiyan/sample.mp4) | **`storyboard.json` only** (the generic pipeline) + ElevenLabs | 42 beats, tarazu, court, samosa CTA |
+| 03 free | [same video, FREE voice](videos/03_do_billiyan/sample_free_voice.mp4) | same storyboard, **no API key** - edge-tts `hi-IN-MadhurNeural` | compare the free voice with ElevenLabs |
 
 Contact sheet of video 03 (`python kahani.py preview videos/03_do_billiyan` - the middle frame of every beat):
 
@@ -42,7 +44,8 @@ Contact sheet of video 03 (`python kahani.py preview videos/03_do_billiyan` - th
 
 ## 1. Setup (once)
 
-Requirements: **Python 3.10+**, **ffmpeg** on PATH, an **ElevenLabs API key**. A GPU with OpenGL makes rendering
+Requirements: **Python 3.10+**, **ffmpeg** on PATH, internet for the voice. An **ElevenLabs API key** is optional: without
+it the free Hindi voice is used (see [Voice: ElevenLabs or free](#voice-elevenlabs-or-free)). A GPU with OpenGL makes rendering
 ~40x faster (any NVIDIA/AMD/Intel GPU from the last 8 years); without it the engine falls back to CPU.
 
 ```bash
@@ -52,7 +55,7 @@ python -m venv .venv
 # Windows: .venv\Scripts\activate      macOS/Linux: source .venv/bin/activate
 pip install -r requirements.txt
 cp .env.example .env        # Windows: copy .env.example .env
-# open .env and paste your ELEVENLABS_API_KEY (ANTHROPIC_API_KEY is optional)
+# optional: open .env and paste your ELEVENLABS_API_KEY (leave it empty = free voice). ANTHROPIC_API_KEY is optional too
 python kahani.py doctor
 ```
 
@@ -67,28 +70,54 @@ python 3.14.7
   [OK] soundfile
   [OK] requests
   [OK] glfw
+  [OK] edge_tts
   [OK] faster_whisper
   [--] anthropic (optional) only for `kahani.py write`
   [OK] ffmpeg
   [OK] ffmpeg rubberband filter
   [OK] fonts
   [OK] GPU (OpenGL via glfw)
-  [--] ELEVENLABS_API_KEY -> needed for `voice` (or pass --audio)
+  [--] ELEVENLABS_API_KEY (optional) not set -> `voice` uses the FREE edge-tts Hindi voice
+  [OK] a voice provider
+  voice that `voice` will use: FREE edge-tts (hi-IN-MadhurNeural)
   [--] ANTHROPIC_API_KEY (optional) only for `write`
 ```
-(the two key rows turn `[OK]` once `.env` is filled in)
+(the key rows turn `[OK]` once `.env` is filled in; with an ElevenLabs key the last line says `ElevenLabs`)
 
 ### .env
 | key | needed for | notes |
 |---|---|---|
-| `ELEVENLABS_API_KEY` | `voice` | elevenlabs.io -> Settings -> API keys |
+| `KAHANI_TTS` | `voice` | `auto` (default: ElevenLabs if a key is set, else free), `elevenlabs`, or `free` |
+| `ELEVENLABS_API_KEY` | `voice` | optional - elevenlabs.io -> Settings -> API keys. Empty = free voice |
 | `ELEVENLABS_VOICE_ID` | `voice` | default `P1bg08DkjqiVEzOn76yG` (deep, calm Hindi storyteller - the channel voice) |
 | `ELEVENLABS_MODEL` | `voice` | default `eleven_v4`, falls back to `eleven_v3` then `eleven_multilingual_v2` |
+| `KAHANI_FREE_VOICE` | free voice | `hi-IN-MadhurNeural` (male) or `hi-IN-SwaraNeural` (female) |
+| `KAHANI_FREE_RATE` / `KAHANI_FREE_PITCH` | free voice | `+8%` / `-6Hz` (faster / deeper). The speed is raised automatically (max +35%) if the read is over 53 s |
 | `ANTHROPIC_API_KEY` | `write` / `make "<story>"` | optional - only for fully automatic script writing outside an agent IDE |
 | `KAHANI_LLM_MODEL` | `write` | default `claude-opus-5-5` |
 | `KAHANI_CPU` | render | `1` forces CPU rendering |
 
 `.env` is git-ignored. Never commit it.
+
+### Voice: ElevenLabs or free
+| | ElevenLabs (premium) | Free (edge-tts) |
+|---|---|---|
+| key | `ELEVENLABS_API_KEY` | none |
+| cost | ~700 credits per video | free (uses Microsoft Edge's online read-aloud voices) |
+| voice | `P1bg08DkjqiVEzOn76yG` - deep, emotional storyteller (the channel voice) | `hi-IN-MadhurNeural` - clear, natural, but flatter |
+| timing | character timestamps | word timestamps (same exact caption sync) |
+| use | `KAHANI_TTS=auto` + key, or `--tts elevenlabs` | no key, or `--tts free` |
+
+Hear both: [ElevenLabs](videos/03_do_billiyan/sample.mp4) vs [free](videos/03_do_billiyan/sample_free_voice.mp4) - same storyboard.
+Real output of the free path (video 03 script, no key):
+```
+== FREE Hindi narration (edge-tts, word timestamps) - set ELEVENLABS_API_KEY for the premium voice
+  free voice (edge-tts): hi-IN-MadhurNeural, rate +8%, pitch -6Hz, 714 characters ...
+  63.9s spoken > 53s -> re-reading at rate +31%
+  153 word timings
+  vo.wav 52.0s, 48 caption chunks -> timeline.json
+```
+Any other voice (your own recording, another TTS): `python kahani.py voice <dir> --audio file.mp3` (Whisper aligns it).
 
 ---
 
@@ -103,11 +132,11 @@ Make video on hindi story -> Lalchi Kutta
 Make video on hindi story -> <paste your own Hindi script here>
 ```
 The agent follows [`AGENTS.md`](AGENTS.md): doctor -> new folder -> research.md -> script.json -> storyboard.json ->
-check -> ElevenLabs voice -> preview (it looks at the contact sheet and fixes beats) -> render -> mix -> post.md.
+check -> voice (ElevenLabs or free) -> preview (it looks at the contact sheet and fixes beats) -> render -> mix -> post.md.
 Antigravity picks up `.agent/workflows/make-hindi-story.md` (slash command) and `.agent/rules/hindi-story.md`;
 Claude Code picks up `CLAUDE.md`, `.claude/commands/` and `.claude/skills/hindi-story`.
 
-### B) Fully automatic from the terminal (needs `ANTHROPIC_API_KEY` + `ELEVENLABS_API_KEY`)
+### B) Fully automatic from the terminal (needs `ANTHROPIC_API_KEY`; `ELEVENLABS_API_KEY` optional)
 ```bash
 pip install anthropic
 python kahani.py make "Lalchi Kutta"
@@ -120,7 +149,7 @@ an example; `kahani.py check` errors are fed back for up to 3 attempts), then th
 python kahani.py new "Lalchi Kutta"            # -> videos/04_lalchi_kutta/ (template script.json + storyboard.json)
 #   write research.md, script.json, storyboard.json  (rules/SCRIPT_RULES.md, rules/STORYBOARD_SPEC.md)
 python kahani.py check   videos/04_lalchi_kutta
-python kahani.py voice   videos/04_lalchi_kutta    # ElevenLabs -> vo.wav + timeline.json
+python kahani.py voice   videos/04_lalchi_kutta    # ElevenLabs or free voice -> vo.wav + timeline.json  (--tts free|elevenlabs)
 python kahani.py preview videos/04_lalchi_kutta    # contact.jpg - look at it!
 python kahani.py render  videos/04_lalchi_kutta    # video_noaudio.mp4
 python kahani.py mix     videos/04_lalchi_kutta    # final.mp4 + final_phone.mp4
@@ -154,7 +183,7 @@ Measured loudness of that file: **-14.2 LUFS integrated, LRA 2.4 LU**.
 | `new` | `script.json`, `storyboard.json` (templates) | instant | - |
 | write (agent or `write`) | `research.md`, `script.json`, `storyboard.json` | 1-3 min | LLM tokens if `write` |
 | `check` | - (prints errors/warnings) | 1 s | - |
-| `voice` | `vo_full_elevenlabs.mp3`, `vo_alignment.json`, `vo.wav`, `timeline.json` | ~20-40 s (estimate) | ~700 ElevenLabs credits (153 words, measured on 02/03) |
+| `voice` | `vo_full_elevenlabs.mp3` (or `vo_full_free.mp3`), `vo_alignment.json`, `vo.wav`, `timeline.json` | ElevenLabs ~20-40 s (estimate); free ~15 s (measured) | ~700 ElevenLabs credits (153 words, measured on 02/03), or free |
 | `preview` | `contact.jpg` | ~40 s (first run also bakes sprites ~1 min) | - |
 | `render` | `video_noaudio.mp4` (1080x1920, 30 fps) | ~110 s for 55 s | - |
 | `mix` | `mix.wav`, `final.mp4`, `final_phone.mp4` (<30 MB) | ~20 s | - |
@@ -175,9 +204,9 @@ story name / script
    |  research.md  (agent or Claude)
    v
 script.json  ---- 10-13 Devanagari lines + Hinglish caption chunks (one red word)
-   |  kahani.py voice  -> ElevenLabs /with-timestamps (one take)
+   |  kahani.py voice  -> ElevenLabs /with-timestamps (one take)  or  free edge-tts with word boundaries
    v
-vo.wav + timeline.json  ---- exact line & caption times from the character alignment
+vo.wav + timeline.json  ---- exact line & caption times from the character / word alignment
    |
 storyboard.json  ---- one beat per caption chunk: set + camera + puppets (pose/anim) + props + stickers
    |  kahani.py preview / render  -> engine/storyboard.py (skia on the GPU, cut-paper sprites, paper texture, captions, CTA phone)
@@ -235,6 +264,7 @@ engine/
   storyboard.py           generic renderer        core.py      skia GPU canvas, rigs, sprites, captions, paper
   scenes.py village.py    sets + code props       cta.py       follow/share phone
   voice_el.py             ElevenLabs + timestamps mixer.py     music + sfx + loudness + mux
+  voice_free.py           FREE edge-tts Hindi voice (no key, word timestamps)
   audio_in.py sfx2.py     synthesised music/foley voicefx.py   optional deeper-voice chain
   split_vo.py vo_timeline.py asr.py               external audio -> timeline (Whisper)
   checker.py writer.py    validation, optional Claude writer
@@ -242,6 +272,7 @@ engine/
   stories/*.py            hand-coded versions of the samples (advanced reference)
 assets/fonts/             Anton + Poppins (SIL OFL)
 videos/0N_*/              samples: script.json, timeline.json, storyboard.json (03), post.md, sample.mp4, contact.jpg
+                          (03 also has sample_free_voice.mp4 = the same video with the free voice)
 ```
 
 ## 5. Troubleshooting

@@ -1,6 +1,6 @@
 ---
 name: hindi-story
-description: Make a 45-56 s vertical Hindi moral-story Short (cut-paper puppets, "par sacchai to ye hai" twist, modern Indian mirror, Hinglish captions with one red word, ElevenLabs Hindi voice, follow/share CTA) with this repo's `python kahani.py` pipeline. Use whenever the user says "Make video on hindi story -> X", asks for a kahani / Panchatantra / moral story Short, gives a Hindi script to animate, or wants to fix or re-render one of the videos in videos/.
+description: Make a 45-56 s vertical Hindi moral-story Short (cut-paper puppets, "par sacchai to ye hai" twist, modern Indian mirror, Hinglish captions with one red word, ElevenLabs Hindi voice or a free edge-tts fallback, follow/share CTA) with this repo's `python kahani.py` pipeline. Use whenever the user says "Make video on hindi story -> X", asks for a kahani / Panchatantra / moral story Short, gives a Hindi script to animate, or wants to fix or re-render one of the videos in videos/.
 ---
 
 Follow `AGENTS.md` in the repo root (the full step list and house rules) and the specs in `rules/`:

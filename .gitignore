@@ -23,6 +23,8 @@ videos/**/mix.wav
 videos/**/vo_fx.wav
 videos/**/vo_takes/
 videos/**/vo_full_elevenlabs.mp3
+videos/**/vo_full_free.mp3
 videos/**/vo_alignment.json
 videos/_*/
 !videos/**/sample.mp4
+!videos/**/sample_free_voice.mp4

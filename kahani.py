@@ -1,12 +1,13 @@
 #!/usr/bin/env python
-"""kahani - make a 45-56 s Hindi moral-story Short (cut-paper puppets, Hinglish captions, ElevenLabs voice).
+"""kahani - make a 45-56 s Hindi moral-story Short (cut-paper puppets, Hinglish captions, ElevenLabs or free Hindi voice).
 
   python kahani.py doctor                      check python packages, ffmpeg, GPU, fonts, .env keys
   python kahani.py catalog                     list every puppet rig (parts, expressions), set and prop type
   python kahani.py new "Pyaasa Kauwa"          create videos/NN_slug/ with template script.json + storyboard.json
   python kahani.py write "Pyaasa Kauwa"        (optional) Claude writes research.md + script.json + storyboard.json
   python kahani.py check  videos/NN_slug       validate script + storyboard (word counts, anchors, rigs, props)
-  python kahani.py voice  videos/NN_slug       ElevenLabs (one take, timestamps) -> vo.wav + timeline.json
+  python kahani.py voice  videos/NN_slug       ElevenLabs if ELEVENLABS_API_KEY is set, else FREE edge-tts Hindi voice
+  python kahani.py voice  videos/NN_slug --tts free         force the free voice (--tts elevenlabs to force ElevenLabs)
   python kahani.py voice  videos/NN_slug --audio my.mp3   use audio you already have (Whisper aligns it)
   python kahani.py preview videos/NN_slug      contact.jpg = middle frame of every beat (look before rendering)
   python kahani.py render videos/NN_slug       video_noaudio.mp4
@@ -53,7 +54,8 @@ def cmd_doctor(a):
     for mod in ["numpy", "cv2", "skia", "soundfile", "requests"]:
         try: __import__(mod); row(mod, True)
         except Exception as e: row(mod, False, f"-> pip install -r requirements.txt ({e})")
-    for mod, why in [("glfw", "(optional) GPU rendering, ~40x faster"), ("faster_whisper", "(optional) only for --audio / external audio"),
+    for mod, why in [("glfw", "(optional) GPU rendering, ~40x faster"), ("edge_tts", "(optional) FREE Hindi voice when there is no ElevenLabs key"),
+                     ("faster_whisper", "(optional) only for --audio / external audio"),
                      ("anthropic", "(optional) only for `kahani.py write`")]:
         try: __import__(mod); row(mod, True)
         except Exception: row(mod, False, why)
@@ -66,7 +68,13 @@ def cmd_doctor(a):
         import core
         g = core.gpu() is not None; row("GPU (OpenGL via glfw)", g, "" if g else "(optional) CPU fallback is slow (~1 s/frame)")
     except Exception as e: row("engine import", False, str(e))
-    row("ELEVENLABS_API_KEY", bool(os.environ.get("ELEVENLABS_API_KEY")), "" if os.environ.get("ELEVENLABS_API_KEY") else "-> needed for `voice` (or pass --audio)")
+    has_el = bool(os.environ.get("ELEVENLABS_API_KEY"))
+    row("ELEVENLABS_API_KEY", has_el, "" if has_el else "(optional) not set -> `voice` uses the FREE edge-tts Hindi voice")
+    try: __import__("edge_tts"); has_free = True
+    except Exception: has_free = False
+    row("a voice provider", has_el or has_free, "" if (has_el or has_free) else "-> pip install edge-tts (free) or set ELEVENLABS_API_KEY")
+    try: print("  voice that `voice` will use:", "ElevenLabs" if tts_provider() == "elevenlabs" else "FREE edge-tts (hi-IN-MadhurNeural)")
+    except SystemExit as e: row("KAHANI_TTS", False, f"-> {e}")
     row("ANTHROPIC_API_KEY", bool(os.environ.get("ANTHROPIC_API_KEY")), "(optional) only for `write`")
     print("\nall required checks passed" if ok else "\nfix the -- rows above")
 
@@ -132,6 +140,15 @@ def cmd_check(a, d=None):
     print("  check OK")
 
 # ------------------------------------------------------------------ voice / preview / render / mix
+def tts_provider(flag=None):
+    """elevenlabs | free.  --tts flag > KAHANI_TTS env > auto (ElevenLabs when a key exists, else free)"""
+    v = (flag or os.environ.get("KAHANI_TTS") or "auto").lower()
+    if v in ("free", "edge", "edge-tts"): return "free"
+    if v in ("elevenlabs", "el", "11labs"):
+        if not os.environ.get("ELEVENLABS_API_KEY"): raise SystemExit("--tts elevenlabs needs ELEVENLABS_API_KEY in .env")
+        return "elevenlabs"
+    return "elevenlabs" if os.environ.get("ELEVENLABS_API_KEY") else "free"
+
 def cmd_voice(a, d=None):
     d = d or resolve_dir(a.dir)
     if getattr(a, "audio", None):
@@ -140,8 +157,14 @@ def cmd_voice(a, d=None):
         r = subprocess.run([sys.executable, os.path.join(ENGINE, "vo_timeline.py"), d]); r.check_returncode()
     else:
         import voice_el
-        step("ElevenLabs narration (one take, character timestamps)")
-        mp3, al = voice_el.generate(d)
+        tts = tts_provider(getattr(a, "tts", None))
+        if tts == "elevenlabs":
+            step("ElevenLabs narration (one take, character timestamps)")
+            mp3, al = voice_el.generate(d)
+        else:
+            import voice_free
+            step("FREE Hindi narration (edge-tts, word timestamps) - set ELEVENLABS_API_KEY for the premium voice")
+            mp3, al = voice_free.generate(d)
         dur, n = voice_el.timeline_from_alignment(d, mp3, al)
         print(f"  vo.wav {dur:.1f}s, {n} caption chunks -> timeline.json")
     tl = json.load(open(os.path.join(d, "timeline.json"), encoding="utf-8"))
@@ -181,7 +204,7 @@ def cmd_make(a):
     cmd_check(None, d)
     tl = os.path.join(d, "timeline.json")
     if a.force_voice or not os.path.exists(tl):
-        cmd_voice(argparse.Namespace(audio=a.audio), d)
+        cmd_voice(argparse.Namespace(audio=a.audio, tts=a.tts), d)
     else:
         print("\n== voice: timeline.json exists, reusing it (pass --force-voice to regenerate)")
     cmd_preview(None, d)
@@ -198,9 +221,11 @@ def main():
     p = sp.add_parser("write"); p.add_argument("story"); p.add_argument("--notes", help="extra instructions for the writer")
     for n in ("check", "preview", "render", "mix"):
         p = sp.add_parser(n); p.add_argument("dir")
-    p = sp.add_parser("voice"); p.add_argument("dir"); p.add_argument("--audio", help="use this audio file instead of ElevenLabs")
+    p = sp.add_parser("voice"); p.add_argument("dir"); p.add_argument("--audio", help="use this audio file instead of TTS")
+    p.add_argument("--tts", choices=["auto", "elevenlabs", "free"], help="voice provider (default auto: ElevenLabs if key, else free)")
     p = sp.add_parser("make"); p.add_argument("story", help="story name (writes everything) or an existing videos/ folder")
     p.add_argument("--audio"); p.add_argument("--notes"); p.add_argument("--force-voice", action="store_true")
+    p.add_argument("--tts", choices=["auto", "elevenlabs", "free"])
     a = ap.parse_args()
     {"doctor": cmd_doctor, "catalog": cmd_catalog, "new": cmd_new, "write": cmd_write, "check": cmd_check, "voice": cmd_voice,
      "preview": cmd_preview, "render": cmd_render, "mix": cmd_mix, "make": cmd_make}[a.cmd](a)

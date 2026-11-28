@@ -5,6 +5,7 @@ skia-python>=87.6
 glfw>=2.7            # GPU rendering through a hidden OpenGL window (falls back to CPU without it)
 soundfile>=0.12
 requests>=2.31       # ElevenLabs API
+edge-tts>=7.0        # FREE Hindi voice when there is no ElevenLabs key
 
 # optional
 faster-whisper>=1.0  # only for `kahani.py voice --audio <file>` (aligning audio you already have)

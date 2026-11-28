@@ -40,6 +40,8 @@ Each line is split into caption chunks: `[devanagari words, "ROMAN CAPTION", [re
 - `speed` 1.0-1.08 tempo (no pitch change) if the take runs long; `voice_fx`: `none` (default) | `warm` | `viraj` (deeper,
   -2 semitones, needs ffmpeg rubberband) | `deeper`.
 - `stability` / `similarity` / `style` (optional) are passed to ElevenLabs voice settings.
+- `free_voice` / `free_rate` / `free_pitch` / `free_max_seconds` (optional) tune the free edge-tts voice (setting
+  `free_rate` turns off its automatic speed-up).
 
 ## Story ideas that fit the cast
 Pyaasa Kauwa (done), Do Billiyan aur Bandar (done), Imandar Lakadhara (done), Chiti aur Tidda, Bandar aur Magarmach,
