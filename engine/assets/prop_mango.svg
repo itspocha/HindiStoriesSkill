@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 320"><defs>
+<linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff0a8"/><stop offset="0.35" stop-color="#f2c445"/><stop offset="1" stop-color="#b9801c"/></linearGradient>
+<linearGradient id="silver" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.4" stop-color="#d4d9e0"/><stop offset="1" stop-color="#8e97a3"/></linearGradient>
+<linearGradient id="iron" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8b9096"/><stop offset="1" stop-color="#4d5157"/></linearGradient>
+<linearGradient id="wood" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8a5a2e"/><stop offset="0.5" stop-color="#a8723c"/><stop offset="1" stop-color="#7a4d26"/></linearGradient>
+<linearGradient id="mango" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffd25a"/><stop offset="0.6" stop-color="#f5a623"/><stop offset="1" stop-color="#e2761b"/></linearGradient>
+</defs><path d="M150,60 Q250,70 262,180 Q270,290 160,300 Q50,300 44,200 Q40,110 150,60 Z" fill="url(#mango)"/><path d="M120,110 Q90,150 96,200" stroke="#ffe9a0" stroke-width="10" fill="none" stroke-linecap="round" opacity="0.8"/><path d="M150,62 Q156,30 172,14" stroke="#6b4a2f" stroke-width="9" fill="none" stroke-linecap="round"/><path d="M166,30 Q220,0 262,36 Q214,62 166,30 Z" fill="#5b9a45"/><path d="M170,30 Q214,24 254,36" stroke="#3f7a32" stroke-width="3" fill="none"/></svg>

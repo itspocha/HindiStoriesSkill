@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" data-origin="200,905" viewBox="0 0 400 920">
+  <!-- Imandar lakadhara: rest pose, feet at (200,905). parts in draw order -->
+  <defs>
+    <linearGradient id="skin" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b0703f"/><stop offset="1" stop-color="#9a5c33"/></linearGradient>
+    <linearGradient id="kurta" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3ecdc"/><stop offset="1" stop-color="#e2d6bd"/></linearGradient>
+    <linearGradient id="dhoti" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f1e9d6"/><stop offset="1" stop-color="#ddd0b4"/></linearGradient>
+    <linearGradient id="turban" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea9a3a"/><stop offset="1" stop-color="#c96d22"/></linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff0a8"/><stop offset="0.35" stop-color="#f2c445"/><stop offset="1" stop-color="#b9801c"/></linearGradient>
+    <linearGradient id="silver" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.4" stop-color="#d4d9e0"/><stop offset="1" stop-color="#8e97a3"/></linearGradient>
+    <linearGradient id="iron" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8b9096"/><stop offset="1" stop-color="#4d5157"/></linearGradient>
+    <linearGradient id="wood" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8a5a2e"/><stop offset="0.5" stop-color="#a8723c"/><stop offset="1" stop-color="#7a4d26"/></linearGradient>
+  </defs>
+
+  <!-- back arm (viewer left) -->
+  <g id="armB_up" data-pivot="134,362" data-parent="torso">
+    <path d="M148,346 Q120,338 108,360 L102,470 L136,474 Z" fill="url(#kurta)"/>
+    <path d="M110,440 L136,442" stroke="#cfc1a3" stroke-width="3" fill="none"/>
+  </g>
+  <g id="armB_lo" data-pivot="119,468" data-parent="armB_up">
+    <path d="M104,462 L134,462 L128,588 L108,588 Z" fill="url(#skin)"/>
+    <path d="M100,585 Q104,572 118,572 Q134,574 136,590 Q136,612 118,616 Q100,612 100,585 Z" fill="#a4643a"/>
+    <circle cx="119" cy="469" r="4.5" fill="#c9a45c" stroke="#8a6a2c" stroke-width="1.2"/>
+  </g>
+
+  <!-- legs + feet -->
+  <g id="legs" data-pivot="200,600" data-parent="torso">
+    <path d="M140,770 L166,770 L164,880 L142,880 Z" fill="url(#skin)"/>
+    <path d="M234,770 L260,770 L258,880 L236,880 Z" fill="url(#skin)"/>
+    <path d="M118,898 Q120,874 146,872 Q170,872 172,894 Q172,906 150,906 L124,906 Q116,906 118,898 Z" fill="#9a5c33"/>
+    <path d="M228,894 Q230,872 254,872 Q280,874 282,898 Q284,906 276,906 L250,906 Q228,906 228,894 Z" fill="#9a5c33"/>
+    <path d="M114,900 L176,900 L176,910 L114,910 Z" fill="#5a3a22"/>
+    <path d="M224,900 L286,900 L286,910 L224,910 Z" fill="#5a3a22"/>
+  </g>
+
+  <!-- torso: neck, kurta, bandi vest, dhoti, gamchha -->
+  <g id="torso" data-pivot="200,600">
+    <path d="M180,280 L220,280 L222,345 L178,345 Z" fill="#9a5c33"/>
+    <path d="M150,334 Q200,322 250,334 L280,362 L290,606 Q200,622 110,606 L120,362 Z" fill="url(#kurta)"/>
+    <path d="M182,333 L200,372 L218,333 Z" fill="#9a5c33"/>
+    <path d="M140,346 L184,336 L197,470 L186,566 L124,566 L126,384 Z" fill="#6e4426"/>
+    <path d="M260,346 L216,336 L203,470 L214,566 L276,566 L274,384 Z" fill="#6e4426"/>
+    <path d="M140,346 L184,336 L190,400" stroke="#8a5a34" stroke-width="4" fill="none"/>
+    <path d="M260,346 L216,336 L210,400" stroke="#8a5a34" stroke-width="4" fill="none"/>
+    <circle cx="194" cy="430" r="4" fill="#d8b46a"/><circle cx="193" cy="470" r="4" fill="#d8b46a"/><circle cx="191" cy="510" r="4" fill="#d8b46a"/>
+    <path d="M112,590 Q200,604 288,590 L300,800 Q266,814 232,800 L207,646 L193,646 L168,800 Q134,814 100,800 Z" fill="url(#dhoti)"/>
+    <path d="M150,610 Q160,700 150,790 M250,610 Q240,700 250,790 M200,606 L200,640" stroke="#cbbd9c" stroke-width="3" fill="none"/>
+    <path d="M114,592 Q200,606 286,592 L286,606 Q200,620 114,606 Z" fill="#b8482e"/>
+    <!-- gamchha (red check) over right shoulder -->
+    <path d="M232,332 Q262,330 284,352 L278,500 L256,506 L250,372 Z" fill="#c23a2e"/>
+    <path d="M256,350 L262,500 M268,346 L272,498" stroke="#f3e6d0" stroke-width="3" fill="none"/>
+    <path d="M252,392 L280,388 M253,432 L279,428 M254,472 L278,468" stroke="#f3e6d0" stroke-width="3" fill="none"/>
+    <path d="M256,506 L260,520 M264,504 L268,518 M272,502 L276,516" stroke="#c23a2e" stroke-width="3"/>
+  </g>
+
+  <!-- head -->
+  <g id="head" transform="translate(200,318) scale(1.24) translate(-200,-318)" data-pivot="200,318" data-parent="torso">
+    <circle cx="136" cy="248" r="15" fill="#9a5c33"/><circle cx="264" cy="248" r="15" fill="#9a5c33"/>
+    <ellipse cx="200" cy="246" rx="64" ry="74" fill="#a8693f"/>
+    <path d="M150,290 Q200,330 250,290 Q240,318 200,322 Q160,318 150,290 Z" fill="#94572f"/>
+    <path d="M198,236 Q188,262 196,268 Q204,272 212,264" stroke="#7d4826" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+    <circle cx="160" cy="268" r="9" fill="#c07a4a" opacity="0.55"/><circle cx="240" cy="268" r="9" fill="#c07a4a" opacity="0.55"/>
+    <path d="M156,286 Q178,268 200,278 Q222,268 244,286 Q250,296 240,298 Q226,288 200,290 Q174,288 160,298 Q150,296 156,286 Z" fill="#1d1612"/>
+    <!-- pagdi -->
+    <path d="M128,222 Q124,140 200,126 Q276,140 272,222 Q240,198 200,202 Q160,198 128,222 Z" fill="url(#turban)"/>
+    <path d="M134,200 Q200,150 266,196 M138,176 Q200,138 262,170 M150,152 Q200,132 252,148" stroke="#b5601c" stroke-width="4" fill="none"/>
+    <path d="M128,222 Q160,200 200,204 Q240,200 272,222 L270,232 Q240,212 200,214 Q160,212 130,232 Z" fill="#b5601c"/>
+    <path d="M240,140 Q270,120 280,150 Q266,146 252,152 Z" fill="#d9812c"/>
+  </g>
+  <g id="brows@neutral" transform="translate(200,318) scale(1.24) translate(-200,-318)" data-pivot="200,220" data-parent="head" data-noshadow="1"><path d="M160,224 Q174,214 190,220" stroke="#1d1612" stroke-width="7" fill="none" stroke-linecap="round"/><path d="M210,220 Q226,214 240,224" stroke="#1d1612" stroke-width="7" fill="none" stroke-linecap="round"/></g>
+  <g id="brows@sad" transform="translate(200,318) scale(1.24) translate(-200,-318)" data-pivot="200,220" data-parent="head" data-noshadow="1"><path d="M160,220 Q175,222 190,212" stroke="#1d1612" stroke-width="7" fill="none" stroke-linecap="round"/><path d="M210,212 Q225,222 240,220" stroke="#1d1612" stroke-width="7" fill="none" stroke-linecap="round"/></g>
+  <g id="brows@angry" transform="translate(200,318) scale(1.24) translate(-200,-318)" data-pivot="200,220" data-parent="head" data-noshadow="1"><path d="M160,214 Q175,218 190,227" stroke="#1d1612" stroke-width="7" fill="none" stroke-linecap="round"/><path d="M210,227 Q225,218 240,214" stroke="#1d1612" stroke-width="7" fill="none" stroke-linecap="round"/></g>
+  <g id="brows@up" transform="translate(200,318) scale(1.24) translate(-200,-318)" data-pivot="200,220" data-parent="head" data-noshadow="1"><path d="M160,210 Q175,198 190,204" stroke="#1d1612" stroke-width="7" fill="none" stroke-linecap="round"/><path d="M210,204 Q225,198 240,210" stroke="#1d1612" stroke-width="7" fill="none" stroke-linecap="round"/></g>
+  <g id="eyes@open" transform="translate(200,318) scale(1.24) translate(-200,-318)" data-pivot="200,240" data-parent="head" data-noshadow="1">
+    <ellipse cx="176" cy="242" rx="12" ry="10" fill="#fbf7ee"/><ellipse cx="224" cy="242" rx="12" ry="10" fill="#fbf7ee"/>
+    <circle cx="178" cy="243" r="6.5" fill="#1a1410"/><circle cx="226" cy="243" r="6.5" fill="#1a1410"/>
+    <circle cx="180" cy="240" r="2" fill="#fff"/><circle cx="228" cy="240" r="2" fill="#fff"/>
+  </g>
+  <g id="eyes@shut" transform="translate(200,318) scale(1.24) translate(-200,-318)" data-pivot="200,240" data-parent="head" data-noedge="1" data-noshadow="1">
+    <path d="M164,244 Q176,250 188,244" stroke="#2a1a10" stroke-width="4.5" fill="none" stroke-linecap="round"/>
+    <path d="M212,244 Q224,250 236,244" stroke="#2a1a10" stroke-width="4.5" fill="none" stroke-linecap="round"/>
+  </g>
+  <g id="eyes@happy" transform="translate(200,318) scale(1.24) translate(-200,-318)" data-pivot="200,240" data-parent="head" data-noedge="1" data-noshadow="1">
+    <path d="M164,246 Q176,232 188,246" stroke="#2a1a10" stroke-width="5" fill="none" stroke-linecap="round"/>
+    <path d="M212,246 Q224,232 236,246" stroke="#2a1a10" stroke-width="5" fill="none" stroke-linecap="round"/>
+  </g>
+  <g id="eyes@wide" transform="translate(200,318) scale(1.24) translate(-200,-318)" data-pivot="200,240" data-parent="head" data-noshadow="1">
+    <ellipse cx="176" cy="240" rx="14" ry="14" fill="#fbf7ee"/><ellipse cx="224" cy="240" rx="14" ry="14" fill="#fbf7ee"/>
+    <circle cx="176" cy="241" r="5" fill="#1a1410"/><circle cx="224" cy="241" r="5" fill="#1a1410"/>
+  </g>
+  <g id="eyes@side" transform="translate(200,318) scale(1.24) translate(-200,-318)" data-pivot="200,240" data-parent="head" data-noshadow="1">
+    <ellipse cx="176" cy="242" rx="12" ry="9" fill="#fbf7ee"/><ellipse cx="224" cy="242" rx="12" ry="9" fill="#fbf7ee"/>
+    <circle cx="183" cy="243" r="6" fill="#1a1410"/><circle cx="231" cy="243" r="6" fill="#1a1410"/>
+    <path d="M163,236 L189,234 M211,234 L237,236" stroke="#9a5c33" stroke-width="5"/>
+  </g>
+  <g id="mouth@neutral" transform="translate(200,318) scale(1.24) translate(-200,-318)" data-pivot="200,300" data-parent="head" data-noedge="1" data-noshadow="1">
+    <path d="M190,304 Q200,307 210,304" stroke="#3a1a10" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+  </g>
+  <g id="mouth@smile" transform="translate(200,318) scale(1.24) translate(-200,-318)" data-pivot="200,300" data-parent="head" data-noedge="1" data-noshadow="1">
+    <path d="M182,300 Q200,320 218,300 Q200,308 182,300 Z" fill="#5a1e16"/>
+    <path d="M186,302 Q200,307 214,302 L212,305 Q200,309 188,305 Z" fill="#fbf7ee"/>
+  </g>
+  <g id="mouth@open" transform="translate(200,318) scale(1.24) translate(-200,-318)" data-pivot="200,300" data-parent="head" data-noedge="1" data-noshadow="1">
+    <ellipse cx="200" cy="306" rx="11" ry="10" fill="#5a1e16"/>
+  </g>
+  <g id="mouth@sad" transform="translate(200,318) scale(1.24) translate(-200,-318)" data-pivot="200,300" data-parent="head" data-noedge="1" data-noshadow="1">
+    <path d="M188,308 Q200,299 212,308" stroke="#3a1a10" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+  </g>
+
+  <!-- front arm (viewer right) -->
+  <g id="armF_up" data-pivot="266,362" data-parent="torso">
+    <path d="M252,346 Q280,338 292,360 L298,470 L264,474 Z" fill="url(#kurta)"/>
+    <path d="M266,440 L294,442" stroke="#cfc1a3" stroke-width="3" fill="none"/>
+    <circle cx="267" cy="364" r="4.5" fill="#c9a45c" stroke="#8a6a2c" stroke-width="1.2"/>
+  </g>
+  <g id="armF_lo" data-pivot="281,468" data-parent="armF_up">
+    <path d="M266,462 L296,462 L292,588 L272,588 Z" fill="url(#skin)"/>
+    <circle cx="281" cy="469" r="4.5" fill="#c9a45c" stroke="#8a6a2c" stroke-width="1.2"/>
+  </g>
+  <!-- axe swap states, held in the front hand (grip at 282,600) -->
+  <g id="axe@iron" data-pivot="282,600" data-parent="armF_lo">
+    <path d="M276,430 L290,430 L292,720 L278,720 Z" fill="url(#wood)"/>
+    <path d="M286,430 L344,410 Q360,452 344,494 L286,478 Z" fill="url(#iron)"/>
+    <path d="M340,414 Q354,452 340,490" stroke="#b9bec4" stroke-width="5" fill="none"/>
+  </g>
+  <g id="axe@gold" data-pivot="282,600" data-parent="armF_lo">
+    <path d="M276,430 L290,430 L292,720 L278,720 Z" fill="url(#gold)"/>
+    <path d="M286,430 L344,410 Q360,452 344,494 L286,478 Z" fill="url(#gold)"/>
+    <path d="M340,414 Q354,452 340,490" stroke="#fff6c8" stroke-width="5" fill="none"/>
+    <circle cx="306" cy="452" r="6" fill="#c0392b"/>
+  </g>
+  <g id="axe@silver" data-pivot="282,600" data-parent="armF_lo">
+    <path d="M276,430 L290,430 L292,720 L278,720 Z" fill="url(#silver)"/>
+    <path d="M286,430 L344,410 Q360,452 344,494 L286,478 Z" fill="url(#silver)"/>
+    <path d="M340,414 Q354,452 340,490" stroke="#ffffff" stroke-width="5" fill="none"/>
+    <circle cx="306" cy="452" r="6" fill="#3a7bd5"/>
+  </g>
+  <g id="handF" data-pivot="282,600" data-parent="armF_lo">
+    <path d="M264,585 Q268,570 282,570 Q298,572 300,590 Q300,614 282,618 Q264,614 264,585 Z" fill="#a4643a"/>
+    <path d="M270,598 L294,598 M270,606 L292,606" stroke="#8a5330" stroke-width="2.5"/>
+  </g>
+</svg>

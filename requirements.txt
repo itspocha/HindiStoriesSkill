@@ -1,0 +1,11 @@
+# core (render + mix)
+numpy>=1.26
+opencv-python-headless>=4.9
+skia-python>=87.6
+glfw>=2.7            # GPU rendering through a hidden OpenGL window (falls back to CPU without it)
+soundfile>=0.12
+requests>=2.31       # ElevenLabs API
+
+# optional
+faster-whisper>=1.0  # only for `kahani.py voice --audio <file>` (aligning audio you already have)
+anthropic>=1.0       # only for `kahani.py write` / `make "<story>"` (auto-writer)

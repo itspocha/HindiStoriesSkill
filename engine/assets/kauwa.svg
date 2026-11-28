@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" data-origin="250,465" viewBox="0 0 520 480">
+  <!-- Indian house crow, profile facing right. feet at (250,465). -->
+  <defs>
+    <linearGradient id="kbody" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c3138"/><stop offset="1" stop-color="#1b1e22"/></linearGradient>
+    <linearGradient id="knape" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8c949c"/><stop offset="1" stop-color="#5d656d"/></linearGradient>
+  </defs>
+  <g id="wingB" data-pivot="250,265" data-parent="body">
+    <path d="M250,262 Q170,210 96,236 Q140,250 160,262 Q120,270 92,292 Q150,300 196,300 Q160,318 140,340 Q210,330 262,300 Z" fill="#15181b"/>
+  </g>
+  <g id="tail" data-pivot="150,318" data-parent="body">
+    <path d="M160,300 L40,330 Q46,346 62,350 L36,366 Q52,380 70,376 L170,340 Z" fill="#1b1e22"/>
+    <path d="M150,316 L60,346 M150,326 L70,366" stroke="#3a4048" stroke-width="3" fill="none"/>
+  </g>
+  <g id="legB" data-pivot="236,372" data-parent="body">
+    <path d="M232,370 L242,370 L238,452 L230,452 Z" fill="#3a3a3a"/>
+    <path d="M206,458 L236,450 L262,458 L262,464 L236,458 L210,464 Z" fill="#3a3a3a"/>
+  </g>
+  <g id="body" data-pivot="250,380">
+    <path d="M140,316 Q150,236 250,222 Q330,214 352,262 Q370,316 330,356 Q280,392 200,376 Q146,364 140,316 Z" fill="url(#kbody)"/>
+    <!-- grey nape/neck shawl of the house crow -->
+    <path d="M276,222 Q330,210 354,250 Q362,286 340,316 Q316,290 296,276 Q270,262 262,236 Z" fill="url(#knape)"/>
+    <path d="M190,300 Q240,330 300,322" stroke="#3a4048" stroke-width="4" fill="none"/>
+  </g>
+  <g id="legF" data-pivot="262,372" data-parent="body">
+    <path d="M258,370 L268,370 L266,454 L258,454 Z" fill="#454545"/>
+    <path d="M232,462 L262,452 L292,462 L292,468 L262,462 L236,468 Z" fill="#454545"/>
+  </g>
+  <g id="wingF" data-pivot="236,262" data-parent="body">
+    <path d="M236,252 Q300,250 316,286 Q300,320 250,334 Q206,346 150,346 Q170,330 186,322 Q150,326 120,320 Q160,304 180,296 Q160,292 140,284 Q190,252 236,252 Z" fill="#23272c"/>
+    <path d="M170,320 Q220,320 270,306 M184,300 Q230,296 280,284" stroke="#3d454e" stroke-width="4" fill="none"/>
+    <circle cx="238" cy="262" r="5" fill="#9aa2aa" stroke="#555" stroke-width="1.2"/>
+  </g>
+  <g id="head" data-pivot="322,250" data-parent="body">
+    <path d="M276,214 Q280,140 344,128 Q404,124 418,180 Q426,236 380,260 Q330,276 300,256 Q276,240 276,214 Z" fill="#1f2226"/>
+    <path d="M280,222 Q284,180 306,160 Q300,200 312,236 Q330,262 362,262 Q330,276 300,256 Q282,242 280,222 Z" fill="url(#knape)"/>
+  </g>
+  <g id="beak@closed" data-pivot="400,196" data-parent="head">
+    <path d="M398,170 Q450,172 500,198 Q452,206 400,212 Z" fill="#2d2f33"/>
+    <path d="M400,200 Q452,202 500,198 Q452,214 402,220 Z" fill="#1a1b1d"/>
+    <path d="M410,180 Q450,182 482,194" stroke="#5a5e64" stroke-width="3" fill="none"/>
+  </g>
+  <g id="beak@open" data-pivot="400,196" data-parent="head">
+    <path d="M398,168 Q450,166 500,184 Q452,196 400,204 Z" fill="#2d2f33"/>
+    <path d="M402,208 Q450,226 492,246 Q448,240 402,226 Z" fill="#1a1b1d"/>
+    <path d="M404,204 Q446,214 488,232 L486,240 Q446,222 404,214 Z" fill="#b3453d"/>
+  </g>
+  <g id="beak@pebble" data-pivot="400,196" data-parent="head">
+    <path d="M398,170 Q450,170 498,190 Q452,200 400,206 Z" fill="#2d2f33"/>
+    <path d="M402,206 Q450,214 494,222 Q448,228 402,222 Z" fill="#1a1b1d"/>
+    <path d="M470,190 Q492,182 510,196 Q518,216 498,226 Q474,230 466,214 Q462,198 470,190 Z" fill="#9e9a92"/>
+    <path d="M478,198 Q490,194 500,200" stroke="#c9c4ba" stroke-width="3" fill="none"/>
+  </g>
+  <g id="eyes@open" data-pivot="360,186" data-parent="head" data-noshadow="1">
+    <circle cx="364" cy="184" r="22" fill="#fbf7ee"/><circle cx="371" cy="186" r="11" fill="#141414"/><circle cx="375" cy="181" r="3.5" fill="#fff"/>
+  </g>
+  <g id="eyes@wide" data-pivot="360,186" data-parent="head" data-noshadow="1">
+    <circle cx="364" cy="182" r="27" fill="#fbf7ee"/><circle cx="368" cy="182" r="8" fill="#141414"/>
+  </g>
+  <g id="eyes@tired" data-pivot="360,186" data-parent="head" data-noshadow="1">
+    <circle cx="364" cy="188" r="20" fill="#fbf7ee"/><circle cx="369" cy="192" r="10" fill="#141414"/>
+    <path d="M340,180 Q364,172 390,180 L390,170 L340,170 Z" fill="#1f2226"/>
+    <path d="M342,181 Q364,175 388,181" stroke="#6f7780" stroke-width="4" fill="none"/>
+  </g>
+  <g id="eyes@happy" data-pivot="360,186" data-parent="head" data-noedge="1" data-noshadow="1">
+    <path d="M346,192 Q364,170 384,192" stroke="#fbf7ee" stroke-width="7" fill="none" stroke-linecap="round"/>
+  </g>
+  <g id="eyes@shut" data-pivot="360,186" data-parent="head" data-noedge="1" data-noshadow="1">
+    <path d="M346,186 Q364,196 384,186" stroke="#fbf7ee" stroke-width="6" fill="none" stroke-linecap="round"/>
+  </g>
+  <g id="eyes@side" data-pivot="360,186" data-parent="head" data-noshadow="1">
+    <circle cx="364" cy="184" r="22" fill="#fbf7ee"/><circle cx="352" cy="186" r="11" fill="#141414"/>
+    <path d="M340,172 Q364,166 388,174 L388,164 L340,164 Z" fill="#1f2226"/>
+  </g>
+  <g id="brows@neutral" data-pivot="360,160" data-parent="head" data-noshadow="1" data-noedge="1"><rect x="0" y="0" width="1" height="1" fill="none"/></g>
+  <g id="brows@angry" data-pivot="360,160" data-parent="head" data-noshadow="1">
+    <path d="M340,152 L388,166" stroke="#0e0f10" stroke-width="8" stroke-linecap="round"/>
+  </g>
+  <g id="brows@sad" data-pivot="360,160" data-parent="head" data-noshadow="1">
+    <path d="M342,164 L386,150" stroke="#0e0f10" stroke-width="8" stroke-linecap="round"/>
+  </g>
+  <g id="brows@up" data-pivot="360,160" data-parent="head" data-noshadow="1">
+    <path d="M342,148 Q364,136 388,148" stroke="#0e0f10" stroke-width="8" fill="none" stroke-linecap="round"/>
+  </g>
+</svg>

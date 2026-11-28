@@ -1,0 +1,28 @@
+# secrets
+.env
+.env.*
+!.env.example
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# engine caches / scratch
+engine/cache/
+engine/out/
+*.log
+
+# generated media (samples are whitelisted below)
+videos/**/frame_*.png
+videos/**/video_noaudio.mp4
+videos/**/final.mp4
+videos/**/final_phone.mp4
+videos/**/mix.wav
+videos/**/vo_fx.wav
+videos/**/vo_takes/
+videos/**/vo_full_elevenlabs.mp3
+videos/**/vo_alignment.json
+videos/_*/
+!videos/**/sample.mp4

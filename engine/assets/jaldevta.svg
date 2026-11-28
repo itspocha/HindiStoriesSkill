@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" data-origin="250,660" viewBox="0 0 500 700">
+  <!-- Jal Devta, waist-up, water line ~ y 660. origin for placement: (250,660) -->
+  <defs>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff0a8"/><stop offset="0.35" stop-color="#f2c445"/><stop offset="1" stop-color="#b9801c"/></linearGradient>
+    <linearGradient id="silver" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.4" stop-color="#d4d9e0"/><stop offset="1" stop-color="#8e97a3"/></linearGradient>
+    <linearGradient id="iron" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8b9096"/><stop offset="1" stop-color="#4d5157"/></linearGradient>
+    <linearGradient id="wood" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8a5a2e"/><stop offset="0.5" stop-color="#a8723c"/><stop offset="1" stop-color="#7a4d26"/></linearGradient>
+    <linearGradient id="bodyg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6aaec0"/><stop offset="1" stop-color="#4b8ea3"/></linearGradient>
+  </defs>
+
+  <g id="armB_up" data-pivot="162,312" data-parent="body">
+    <path d="M176,292 Q140,286 128,312 L112,440 L150,446 Z" fill="#5c9eb2"/>
+    <rect x="114" y="392" width="38" height="14" fill="url(#gold)"/>
+  </g>
+  <g id="armB_lo" data-pivot="131,440" data-parent="armB_up">
+    <path d="M114,436 L150,436 L144,560 L120,560 Z" fill="#5c9eb2"/>
+    <path d="M110,556 Q114,542 132,542 Q150,544 152,562 Q152,588 132,592 Q110,588 110,556 Z" fill="#5598ac"/>
+    <circle cx="131" cy="441" r="5" fill="#f2c445"/>
+  </g>
+
+  <g id="body" data-pivot="250,660">
+    <!-- flowing white hair behind -->
+    <path d="M160,170 Q130,300 150,420 Q170,360 190,330 L310,330 Q330,360 350,420 Q370,300 340,170 Z" fill="#eef3f4"/>
+    <path d="M168,240 Q160,320 166,380 M332,240 Q340,320 334,380" stroke="#c9d6da" stroke-width="5" fill="none"/>
+    <!-- neck + torso -->
+    <rect x="222" y="240" width="56" height="70" fill="#5598ac"/>
+    <path d="M170,300 Q250,280 330,300 Q350,330 346,420 L336,670 L164,670 L154,420 Q150,330 170,300 Z" fill="url(#bodyg)"/>
+    <path d="M206,420 Q250,436 294,420 M214,470 Q250,482 286,470" stroke="#3f7f93" stroke-width="5" fill="none"/>
+    <!-- angavastram drape -->
+    <path d="M168,300 Q200,296 230,330 L330,560 L320,640 L292,640 L200,400 Q176,350 168,300 Z" fill="#e9b949"/>
+    <path d="M210,360 L310,580 M196,330 L290,560" stroke="#c9962a" stroke-width="5" fill="none"/>
+    <!-- pearl necklace -->
+    <path d="M204,304 Q250,370 296,304" stroke="#fbf7ee" stroke-width="9" stroke-dasharray="1 11" stroke-linecap="round" fill="none"/>
+    <circle cx="250" cy="352" r="12" fill="#2f8f6b"/><circle cx="250" cy="352" r="5" fill="#bff0d8"/>
+    <!-- waist cloth top -->
+    <path d="M160,600 Q250,620 340,600 L340,670 L160,670 Z" fill="#2a6f86"/>
+    <path d="M160,600 Q250,620 340,600 L340,616 Q250,636 160,616 Z" fill="url(#gold)"/>
+  </g>
+
+  <g id="head" data-pivot="250,300" data-parent="body">
+    <circle cx="180" cy="210" r="15" fill="#5598ac"/><circle cx="320" cy="210" r="15" fill="#5598ac"/>
+    <ellipse cx="250" cy="205" rx="68" ry="78" fill="#64a7ba"/>
+    <circle cx="206" cy="232" r="10" fill="#8cc5d4" opacity="0.6"/><circle cx="294" cy="232" r="10" fill="#8cc5d4" opacity="0.6"/>
+    <path d="M248,196 Q238,224 246,230 Q256,234 262,226" stroke="#3f7f93" stroke-width="4" fill="none" stroke-linecap="round"/>
+    <!-- tilak -->
+    <path d="M250,140 L244,168 Q250,176 256,168 Z" fill="#d23b2b"/>
+    <!-- beard + moustache -->
+    <path d="M186,236 Q200,300 250,360 Q300,300 314,236 Q300,262 280,258 Q250,276 220,258 Q200,262 186,236 Z" fill="#f4f7f7"/>
+    <path d="M216,248 Q234,236 250,246 Q266,236 284,248 Q290,258 278,258 Q264,250 250,254 Q236,250 222,258 Q210,258 216,248 Z" fill="#ffffff"/>
+    <path d="M232,290 Q250,320 268,290 M220,300 Q250,344 280,300" stroke="#cfdcdf" stroke-width="4" fill="none"/>
+    <!-- mukut (crown) -->
+    <path d="M180,160 L188,96 L210,122 L228,62 L250,110 L272,62 L290,122 L312,96 L320,160 Q250,140 180,160 Z" fill="url(#gold)"/>
+    <path d="M178,152 Q250,134 322,152 L322,170 Q250,152 178,170 Z" fill="#c9922a"/>
+    <circle cx="250" cy="128" r="12" fill="#2f8f6b"/><circle cx="228" cy="62" r="7" fill="#d23b2b"/><circle cx="272" cy="62" r="7" fill="#d23b2b"/>
+    <circle cx="210" cy="150" r="4" fill="#fbf7ee"/><circle cx="250" cy="145" r="4" fill="#fbf7ee"/><circle cx="290" cy="150" r="4" fill="#fbf7ee"/>
+  </g>
+  <g id="eyes@calm" data-pivot="250,200" data-parent="head" data-noedge="1" data-noshadow="1">
+    <path d="M212,204 Q226,214 240,204" stroke="#1c3a44" stroke-width="5" fill="none" stroke-linecap="round"/>
+    <path d="M260,204 Q274,214 288,204" stroke="#1c3a44" stroke-width="5" fill="none" stroke-linecap="round"/>
+    <path d="M210,186 Q226,178 240,184 M260,184 Q274,178 290,186" stroke="#eef3f4" stroke-width="6" fill="none" stroke-linecap="round"/>
+  </g>
+  <g id="eyes@open" data-pivot="250,200" data-parent="head" data-noshadow="1">
+    <ellipse cx="226" cy="204" rx="13" ry="11" fill="#fbf7ee"/><ellipse cx="274" cy="204" rx="13" ry="11" fill="#fbf7ee"/>
+    <circle cx="227" cy="205" r="6.5" fill="#1c2a30"/><circle cx="275" cy="205" r="6.5" fill="#1c2a30"/>
+    <circle cx="229" cy="202" r="2" fill="#fff"/><circle cx="277" cy="202" r="2" fill="#fff"/>
+    <path d="M208,184 Q226,174 242,182 M258,182 Q274,174 292,184" stroke="#eef3f4" stroke-width="7" fill="none" stroke-linecap="round"/>
+  </g>
+  <g id="eyes@knowing" data-pivot="250,200" data-parent="head" data-noshadow="1">
+    <ellipse cx="226" cy="206" rx="13" ry="8" fill="#fbf7ee"/><ellipse cx="274" cy="206" rx="13" ry="8" fill="#fbf7ee"/>
+    <circle cx="224" cy="207" r="6" fill="#1c2a30"/><circle cx="272" cy="207" r="6" fill="#1c2a30"/>
+    <path d="M211,199 L241,198 M259,198 L289,199" stroke="#64a7ba" stroke-width="7"/>
+    <path d="M208,190 Q226,186 242,192 M258,190 Q274,182 292,186" stroke="#eef3f4" stroke-width="7" fill="none" stroke-linecap="round"/>
+  </g>
+  <g id="mouth@smile" data-pivot="250,270" data-parent="head" data-noedge="1" data-noshadow="1">
+    <path d="M236,268 Q250,280 264,268" stroke="#7a3a2a" stroke-width="4" fill="none" stroke-linecap="round"/>
+  </g>
+  <g id="mouth@open" data-pivot="250,270" data-parent="head" data-noedge="1" data-noshadow="1">
+    <ellipse cx="250" cy="272" rx="10" ry="8" fill="#7a3a2a"/>
+  </g>
+
+  <g id="armF_up" data-pivot="338,312" data-parent="body">
+    <path d="M324,292 Q360,286 372,312 L388,440 L350,446 Z" fill="#5c9eb2"/>
+    <rect x="348" y="392" width="38" height="14" fill="url(#gold)"/>
+  </g>
+  <g id="armF_lo" data-pivot="369,440" data-parent="armF_up">
+    <path d="M350,436 L386,436 L380,560 L356,560 Z" fill="#5c9eb2"/>
+    <circle cx="369" cy="441" r="5" fill="#f2c445"/>
+  </g>
+  <g id="axe@gold" data-pivot="368,572" data-parent="armF_lo">
+    <path d="M362,400 L376,400 L378,690 L364,690 Z" fill="url(#gold)"/>
+    <path d="M372,400 L430,380 Q446,422 430,464 L372,448 Z" fill="url(#gold)"/>
+    <path d="M426,384 Q440,422 426,460" stroke="#fff6c8" stroke-width="5" fill="none"/>
+    <circle cx="392" cy="422" r="6" fill="#c0392b"/>
+  </g>
+  <g id="axe@silver" data-pivot="368,572" data-parent="armF_lo">
+    <path d="M362,400 L376,400 L378,690 L364,690 Z" fill="url(#silver)"/>
+    <path d="M372,400 L430,380 Q446,422 430,464 L372,448 Z" fill="url(#silver)"/>
+    <path d="M426,384 Q440,422 426,460" stroke="#ffffff" stroke-width="5" fill="none"/>
+    <circle cx="392" cy="422" r="6" fill="#3a7bd5"/>
+  </g>
+  <g id="axe@iron" data-pivot="368,572" data-parent="armF_lo">
+    <path d="M362,400 L376,400 L378,690 L364,690 Z" fill="url(#wood)"/>
+    <path d="M372,400 L430,380 Q446,422 430,464 L372,448 Z" fill="url(#iron)"/>
+    <path d="M426,384 Q440,422 426,460" stroke="#b9bec4" stroke-width="5" fill="none"/>
+  </g>
+  <g id="handF" data-pivot="368,572" data-parent="armF_lo">
+    <path d="M348,556 Q352,542 370,542 Q388,544 390,562 Q390,588 370,592 Q348,588 348,556 Z" fill="#5598ac"/>
+  </g>
+</svg>

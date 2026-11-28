@@ -1,0 +1,2289 @@
+{
+ "note": "Do Billiyan aur Bandar - storyboard version (no custom code). Coordinates: village set = 2400x1920 world, cats sit on the chabutra at y 1300; screen sets = 1080x1920.",
+ "paper_seed": 9,
+ "caption": {
+  "y": 1600,
+  "size": 78
+ },
+ "cta": {
+  "at": [
+   13,
+   1
+  ],
+  "delay": 0.75,
+  "contact": "SAMOSA CHOR BHAI",
+  "gag": "samosa"
+ },
+ "music": [
+  {
+   "t": 0,
+   "mood": "warm"
+  },
+  {
+   "at": [
+    3,
+    0
+   ],
+   "mood": "mystery"
+  },
+  {
+   "at": [
+    8,
+    0
+   ],
+   "mood": "modern"
+  },
+  {
+   "at": [
+    12,
+    0
+   ],
+   "mood": "resolve"
+  }
+ ],
+ "beats": [
+  {
+   "at": [
+    1,
+    0
+   ],
+   "note": "two happy cats",
+   "set": "village",
+   "camera": {
+    "cx": 540,
+    "cy": 1150,
+    "z": [
+     2.05,
+     2.2
+    ]
+   },
+   "actors": [
+    {
+     "rig": "billi_orange",
+     "x": 420,
+     "y": 1300,
+     "s": 0.62,
+     "pose": {
+      "eyes@": "happy",
+      "mouth@": "neutral"
+     },
+     "anim": {
+      "tail": true,
+      "head_bob": 2
+     }
+    },
+    {
+     "rig": "billi_grey",
+     "x": 660,
+     "y": 1300,
+     "s": 0.62,
+     "flip": true,
+     "pose": {
+      "eyes@": "happy",
+      "mouth@": "neutral"
+     },
+     "anim": {
+      "tail": true,
+      "head_bob": 2
+     },
+     "phase": 1
+    }
+   ]
+  },
+  {
+   "at": [
+    1,
+    1
+   ],
+   "note": "a roti falls between them",
+   "set": "village",
+   "camera": {
+    "cx": 540,
+    "cy": 1150,
+    "z": 2.15
+   },
+   "actors": [
+    {
+     "rig": "billi_orange",
+     "x": 420,
+     "y": 1300,
+     "s": 0.62,
+     "pose": {
+      "eyes@": "wide",
+      "mouth@": "open",
+      "head": -10
+     }
+    },
+    {
+     "rig": "billi_grey",
+     "x": 660,
+     "y": 1300,
+     "s": 0.62,
+     "flip": true,
+     "pose": {
+      "eyes@": "wide",
+      "mouth@": "open",
+      "head": -10
+     }
+    }
+   ],
+   "props": [
+    {
+     "type": "roti",
+     "x": 540,
+     "y": 1180,
+     "r": 70,
+     "fall": [
+      700,
+      1180
+     ],
+     "rot": [
+      0,
+      200
+     ],
+     "z": 1
+    }
+   ]
+  },
+  {
+   "at": [
+    1,
+    2
+   ],
+   "note": "fight",
+   "set": "village",
+   "camera": {
+    "cx": 540,
+    "cy": 1150,
+    "z": 2.35,
+    "shake": 6
+   },
+   "actors": [
+    {
+     "rig": "billi_orange",
+     "x": 430,
+     "y": 1300,
+     "s": 0.62,
+     "pose": {
+      "eyes@": "angry",
+      "mouth@": "hiss",
+      "head": 6
+     }
+    },
+    {
+     "rig": "billi_grey",
+     "x": 650,
+     "y": 1300,
+     "s": 0.62,
+     "flip": true,
+     "pose": {
+      "eyes@": "angry",
+      "mouth@": "hiss",
+      "head": 6
+     }
+    }
+   ],
+   "props": [
+    {
+     "type": "roti",
+     "x": 540,
+     "y": 1180,
+     "r": 70
+    }
+   ],
+   "labels": [
+    {
+     "text": "MERI!",
+     "x": 300,
+     "y": 560,
+     "size": 90,
+     "rot": -8
+    },
+    {
+     "text": "NAHI, MERI!",
+     "x": 780,
+     "y": 680,
+     "size": 80,
+     "color": "ink",
+     "rot": 6,
+     "at": 0.25
+    }
+   ]
+  },
+  {
+   "at": [
+    1,
+    3
+   ],
+   "note": "monkey drops in",
+   "set": "village",
+   "camera": {
+    "cx": 640,
+    "cy": 1150,
+    "z": 1.85
+   },
+   "actors": [
+    {
+     "rig": "billi_orange",
+     "x": 430,
+     "y": 1300,
+     "s": 0.62,
+     "pose": {
+      "eyes@": "angry",
+      "mouth@": "hiss"
+     }
+    },
+    {
+     "rig": "billi_grey",
+     "x": 650,
+     "y": 1300,
+     "s": 0.62,
+     "flip": true,
+     "pose": {
+      "eyes@": "angry",
+      "mouth@": "hiss"
+     }
+    },
+    {
+     "rig": "bandar",
+     "x": 880,
+     "y": 1330,
+     "s": 0.62,
+     "enter": "drop",
+     "pose": {
+      "eyes@": "smug",
+      "mouth@": "grin",
+      "armF_up": -30,
+      "armB_up": 30
+     },
+     "anim": {
+      "tail": true
+     }
+    }
+   ],
+   "props": [
+    {
+     "type": "roti",
+     "x": 540,
+     "y": 1180,
+     "r": 70
+    }
+   ]
+  },
+  {
+   "at": [
+    1,
+    4
+   ],
+   "note": "monkey eats it all",
+   "set": "village",
+   "camera": {
+    "cx": 640,
+    "cy": 1150,
+    "z": 2.15
+   },
+   "actors": [
+    {
+     "rig": "billi_orange",
+     "x": 380,
+     "y": 1300,
+     "s": 0.62,
+     "pose": {
+      "eyes@": "wide",
+      "mouth@": "open"
+     }
+    },
+    {
+     "rig": "billi_grey",
+     "x": 560,
+     "y": 1300,
+     "s": 0.62,
+     "pose": {
+      "eyes@": "wide",
+      "mouth@": "open"
+     }
+    },
+    {
+     "rig": "bandar",
+     "x": 820,
+     "y": 1330,
+     "s": 0.7,
+     "pose": {
+      "eyes@": "happy",
+      "mouth@": "grin",
+      "armF_up": 40,
+      "armF_lo": 120
+     },
+     "anim": {
+      "chew": true
+     }
+    }
+   ],
+   "labels": [
+    {
+     "text": "GULP!",
+     "x": 760,
+     "y": 560,
+     "size": 90,
+     "rot": 6,
+     "at": 0.4
+    }
+   ],
+   "sfx": [
+    [
+     "pop",
+     0.4,
+     0.22
+    ]
+   ]
+  },
+  {
+   "at": [
+    2,
+    0
+   ],
+   "note": "blackboard",
+   "set": "blackboard",
+   "set_opts": {
+    "lines": [
+     [
+      "MORAL:",
+      0.0,
+      80,
+      560
+     ]
+    ]
+   }
+  },
+  {
+   "at": [
+    2,
+    1
+   ],
+   "set": "blackboard",
+   "set_opts": {
+    "lines": [
+     [
+      "MORAL:",
+      -1,
+      80,
+      560
+     ],
+     [
+      "BANDAR",
+      0.0,
+      150,
+      820
+     ],
+     [
+      "CHAALAAK THA",
+      0.35,
+      120,
+      1010
+     ]
+    ]
+   }
+  },
+  {
+   "at": [
+    3,
+    0
+   ],
+   "note": "twist: push in on the monkey, dusk",
+   "set": "village",
+   "set_opts": {
+    "tod": 0.6
+   },
+   "camera": {
+    "cx": 880,
+    "cy": 1000,
+    "z": [
+     2.4,
+     2.8
+    ]
+   },
+   "actors": [
+    {
+     "rig": "bandar",
+     "x": 880,
+     "y": 1330,
+     "s": 0.7,
+     "pose": {
+      "eyes@": "smug",
+      "mouth@": "closed"
+     },
+     "anim": {
+      "tail": true,
+      "head_bob": 3
+     }
+    }
+   ]
+  },
+  {
+   "at": [
+    3,
+    2
+   ],
+   "note": "shrug",
+   "set": "village",
+   "set_opts": {
+    "tod": 0.6
+   },
+   "camera": {
+    "cx": 880,
+    "cy": 1150,
+    "z": 2.65
+   },
+   "actors": [
+    {
+     "rig": "bandar",
+     "x": 880,
+     "y": 1330,
+     "s": 0.7,
+     "pose": {
+      "eyes@": "side",
+      "mouth@": "closed",
+      "armF_up": -70,
+      "armF_lo": -40,
+      "armB_up": 70,
+      "armB_lo": 40,
+      "head": -8
+     }
+    }
+   ]
+  },
+  {
+   "at": [
+    3,
+    3
+   ],
+   "note": "not stolen",
+   "set": "village",
+   "set_opts": {
+    "tod": 0.6
+   },
+   "camera": {
+    "cx": 880,
+    "cy": 1150,
+    "z": 2.65
+   },
+   "actors": [
+    {
+     "rig": "bandar",
+     "x": 880,
+     "y": 1330,
+     "s": 0.7,
+     "pose": {
+      "eyes@": "side",
+      "mouth@": "closed",
+      "armF_up": -70,
+      "armF_lo": -40,
+      "armB_up": 70,
+      "armB_lo": 40,
+      "head": -8
+     }
+    }
+   ],
+   "stamp": {
+    "text": "CHORI? NAHI!",
+    "x": 540,
+    "y": 760,
+    "rot": -12
+   },
+   "sfx": [
+    [
+     "stamp",
+     0.0,
+     0.3
+    ]
+   ]
+  },
+  {
+   "at": [
+    3,
+    4
+   ],
+   "note": "cats hand the roti over",
+   "set": "village",
+   "set_opts": {
+    "tod": 0.6
+   },
+   "camera": {
+    "cx": 640,
+    "cy": 1150,
+    "z": 2.05
+   },
+   "actors": [
+    {
+     "rig": "billi_orange",
+     "x": 420,
+     "y": 1300,
+     "s": 0.62,
+     "pose": {
+      "eyes@": "angry",
+      "mouth@": "neutral",
+      "head": -14
+     }
+    },
+    {
+     "rig": "billi_grey",
+     "x": 540,
+     "y": 1300,
+     "s": 0.62,
+     "pose": {
+      "eyes@": "angry",
+      "mouth@": "neutral",
+      "head": -14
+     }
+    },
+    {
+     "rig": "bandar",
+     "x": 880,
+     "y": 1330,
+     "s": 0.7,
+     "pose": {
+      "eyes@": "happy",
+      "mouth@": "grin",
+      "armB_up": 60,
+      "armB_lo": 40
+     }
+    }
+   ],
+   "props": [
+    {
+     "type": "roti",
+     "x": [
+      560,
+      760
+     ],
+     "y": 1110,
+     "r": 70,
+     "z": 2
+    }
+   ],
+   "labels": [
+    {
+     "text": "LO JI, AAP HI TOLO",
+     "x": 540,
+     "y": 520,
+     "size": 64,
+     "color": "ink"
+    }
+   ]
+  },
+  {
+   "at": [
+    4,
+    0
+   ],
+   "note": "back to back",
+   "set": "village",
+   "set_opts": {
+    "tod": 0.6
+   },
+   "camera": {
+    "cx": 540,
+    "cy": 1150,
+    "z": 2.35
+   },
+   "actors": [
+    {
+     "rig": "billi_orange",
+     "x": 400,
+     "y": 1300,
+     "s": 0.62,
+     "flip": true,
+     "pose": {
+      "eyes@": "side",
+      "mouth@": "sad"
+     }
+    },
+    {
+     "rig": "billi_grey",
+     "x": 680,
+     "y": 1300,
+     "s": 0.62,
+     "pose": {
+      "eyes@": "side",
+      "mouth@": "sad"
+     }
+    }
+   ],
+   "labels": [
+    {
+     "text": "HUMPH",
+     "x": 270,
+     "y": 600,
+     "size": 70,
+     "color": "ink",
+     "rot": -6
+    },
+    {
+     "text": "HUMPH",
+     "x": 810,
+     "y": 640,
+     "size": 70,
+     "color": "ink",
+     "rot": 6,
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "at": [
+    4,
+    1
+   ],
+   "note": "no talking",
+   "set": "village",
+   "set_opts": {
+    "tod": 0.6
+   },
+   "camera": {
+    "cx": 540,
+    "cy": 1150,
+    "z": 2.35
+   },
+   "actors": [
+    {
+     "rig": "billi_orange",
+     "x": 400,
+     "y": 1300,
+     "s": 0.62,
+     "flip": true,
+     "pose": {
+      "eyes@": "side",
+      "mouth@": "sad"
+     }
+    },
+    {
+     "rig": "billi_grey",
+     "x": 680,
+     "y": 1300,
+     "s": 0.62,
+     "pose": {
+      "eyes@": "side",
+      "mouth@": "sad"
+     }
+    }
+   ],
+   "screen_props": [
+    {
+     "type": "bubble",
+     "text": "BAAT KARE?",
+     "x": 540,
+     "y": 800,
+     "cross": 0.45
+    }
+   ]
+  },
+  {
+   "at": [
+    4,
+    2
+   ],
+   "note": "wanted poster",
+   "set": "village",
+   "set_opts": {
+    "tod": 0.6
+   },
+   "camera": {
+    "cx": 1150,
+    "cy": 900,
+    "z": 2.05
+   },
+   "screen_props": [
+    {
+     "type": "rect",
+     "x": 290,
+     "y": 440,
+     "w": 500,
+     "h": 640,
+     "color": [
+      250,
+      248,
+      242
+     ],
+     "pop": true
+    },
+    {
+     "type": "rect",
+     "x": 304,
+     "y": 454,
+     "w": 472,
+     "h": 612,
+     "color": [
+      240,
+      222,
+      180
+     ]
+    },
+    {
+     "type": "text",
+     "text": "WANTED",
+     "x": 540,
+     "y": 530,
+     "size": 96,
+     "color": "brown"
+    },
+    {
+     "type": "tarazu",
+     "x": 540,
+     "y": 650,
+     "s": 0.42,
+     "wobble": 8
+    },
+    {
+     "type": "text",
+     "text": "TARAZU WALA",
+     "x": 540,
+     "y": 920,
+     "size": 64
+    },
+    {
+     "type": "text",
+     "text": "JALDI!",
+     "x": 540,
+     "y": 1000,
+     "size": 54,
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    4,
+    3
+   ],
+   "note": "monkey with the tarazu",
+   "set": "village",
+   "set_opts": {
+    "tod": 0.6
+   },
+   "camera": {
+    "cx": 700,
+    "cy": 1150,
+    "z": 1.9
+   },
+   "actors": [
+    {
+     "rig": "billi_orange",
+     "x": 400,
+     "y": 1300,
+     "s": 0.62,
+     "pose": {
+      "eyes@": "wide",
+      "mouth@": "open"
+     }
+    },
+    {
+     "rig": "billi_grey",
+     "x": 560,
+     "y": 1300,
+     "s": 0.62,
+     "pose": {
+      "eyes@": "wide",
+      "mouth@": "open"
+     }
+    },
+    {
+     "rig": "bandar",
+     "x": 880,
+     "y": 1330,
+     "s": 0.7,
+     "pose": {
+      "eyes@": "smug",
+      "mouth@": "grin",
+      "armF_up": -150,
+      "armF_lo": -10
+     },
+     "hold": {
+      "type": "tarazu",
+      "part": "armF_lo",
+      "at": [
+       363,
+       520
+      ],
+      "s": 0.5,
+      "rod": 0,
+      "wobble": 6
+     }
+    }
+   ]
+  },
+  {
+   "at": [
+    5,
+    0
+   ],
+   "note": "weighing",
+   "set": "plain",
+   "set_opts": {
+    "color": [
+     226,
+     150,
+     120
+    ],
+    "floor": 1380,
+    "floor_color": [
+     201,
+     143,
+     74
+    ],
+    "stripes": false
+   },
+   "actors": [
+    {
+     "rig": "bandar",
+     "x": 500,
+     "y": 1870,
+     "s": 1.45,
+     "pose": {
+      "eyes@": "smug",
+      "mouth@": "grin",
+      "armF_up": -168,
+      "armF_lo": -4
+     },
+     "hold": {
+      "type": "tarazu",
+      "part": "armF_lo",
+      "at": [
+       363,
+       520
+      ],
+      "rod": 300,
+      "s": 0.78,
+      "tilt": [
+       [
+        0,
+        0
+       ],
+       [
+        0.4,
+        14
+       ]
+      ],
+      "left": 0.55,
+      "right": 0.45
+     }
+    }
+   ]
+  },
+  {
+   "at": [
+    5,
+    1
+   ],
+   "set": "plain",
+   "set_opts": {
+    "color": [
+     226,
+     150,
+     120
+    ],
+    "floor": 1380,
+    "floor_color": [
+     201,
+     143,
+     74
+    ],
+    "stripes": false
+   },
+   "actors": [
+    {
+     "rig": "bandar",
+     "x": 500,
+     "y": 1870,
+     "s": 1.45,
+     "pose": {
+      "eyes@": "smug",
+      "mouth@": "grin",
+      "armF_up": -168,
+      "armF_lo": -4
+     },
+     "hold": {
+      "type": "tarazu",
+      "part": "armF_lo",
+      "at": [
+       363,
+       520
+      ],
+      "rod": 300,
+      "s": 0.78,
+      "tilt": 14,
+      "wobble": 2,
+      "left": 0.55,
+      "right": 0.45
+     }
+    }
+   ],
+   "labels": [
+    {
+     "text": "ISME ZYAADA!",
+     "x": 540,
+     "y": 250,
+     "size": 84
+    }
+   ]
+  },
+  {
+   "at": [
+    5,
+    2
+   ],
+   "set": "plain",
+   "set_opts": {
+    "color": [
+     226,
+     150,
+     120
+    ],
+    "floor": 1380,
+    "floor_color": [
+     201,
+     143,
+     74
+    ],
+    "stripes": false
+   },
+   "actors": [
+    {
+     "rig": "bandar",
+     "x": 500,
+     "y": 1870,
+     "s": 1.45,
+     "pose": {
+      "eyes@": "happy",
+      "mouth@": "grin",
+      "armF_up": -168,
+      "armF_lo": -4,
+      "armB_up": 40,
+      "armB_lo": 110
+     },
+     "anim": {
+      "chew": true
+     },
+     "hold": {
+      "type": "tarazu",
+      "part": "armF_lo",
+      "at": [
+       363,
+       520
+      ],
+      "rod": 300,
+      "s": 0.78,
+      "tilt": [
+       [
+        0,
+        14
+       ],
+       [
+        0.5,
+        -12
+       ]
+      ],
+      "left": [
+       0.55,
+       0.38
+      ],
+      "right": 0.45
+     }
+    }
+   ],
+   "labels": [
+    {
+     "text": "CHOMP",
+     "x": 540,
+     "y": 250,
+     "size": 84
+    }
+   ],
+   "sfx": [
+    [
+     "pop",
+     0.15,
+     0.22
+    ]
+   ]
+  },
+  {
+   "at": [
+    6,
+    0
+   ],
+   "set": "plain",
+   "set_opts": {
+    "color": [
+     226,
+     150,
+     120
+    ],
+    "floor": 1380,
+    "floor_color": [
+     201,
+     143,
+     74
+    ],
+    "stripes": false
+   },
+   "actors": [
+    {
+     "rig": "bandar",
+     "x": 500,
+     "y": 1870,
+     "s": 1.45,
+     "pose": {
+      "eyes@": "smug",
+      "mouth@": "grin",
+      "armF_up": -168,
+      "armF_lo": -4
+     },
+     "hold": {
+      "type": "tarazu",
+      "part": "armF_lo",
+      "at": [
+       363,
+       520
+      ],
+      "rod": 300,
+      "s": 0.78,
+      "tilt": -12,
+      "wobble": 2,
+      "left": 0.38,
+      "right": 0.45
+     }
+    }
+   ],
+   "labels": [
+    {
+     "text": "AB ISME!",
+     "x": 540,
+     "y": 250,
+     "size": 84
+    }
+   ]
+  },
+  {
+   "at": [
+    6,
+    1
+   ],
+   "set": "plain",
+   "set_opts": {
+    "color": [
+     226,
+     150,
+     120
+    ],
+    "floor": 1380,
+    "floor_color": [
+     201,
+     143,
+     74
+    ],
+    "stripes": false
+   },
+   "actors": [
+    {
+     "rig": "bandar",
+     "x": 500,
+     "y": 1870,
+     "s": 1.45,
+     "pose": {
+      "eyes@": "happy",
+      "mouth@": "grin",
+      "armF_up": -168,
+      "armF_lo": -4,
+      "armB_up": 40,
+      "armB_lo": 110
+     },
+     "anim": {
+      "chew": true
+     },
+     "hold": {
+      "type": "tarazu",
+      "part": "armF_lo",
+      "at": [
+       363,
+       520
+      ],
+      "rod": 300,
+      "s": 0.78,
+      "tilt": [
+       [
+        0,
+        -12
+       ],
+       [
+        0.5,
+        6
+       ]
+      ],
+      "left": 0.38,
+      "right": [
+       0.45,
+       0.3
+      ]
+     }
+    }
+   ],
+   "labels": [
+    {
+     "text": "CHOMP CHOMP",
+     "x": 540,
+     "y": 250,
+     "size": 84
+    }
+   ],
+   "sfx": [
+    [
+     "pop",
+     0.15,
+     0.22
+    ]
+   ]
+  },
+  {
+   "at": [
+    7,
+    0
+   ],
+   "note": "cats watch",
+   "set": "plain",
+   "set_opts": {
+    "color": [
+     226,
+     150,
+     120
+    ],
+    "floor": 1380,
+    "floor_color": [
+     201,
+     143,
+     74
+    ],
+    "stripes": false
+   },
+   "actors": [
+    {
+     "rig": "bandar",
+     "x": 500,
+     "y": 1870,
+     "s": 1.45,
+     "pose": {
+      "eyes@": "smug",
+      "mouth@": "grin",
+      "armF_up": -168,
+      "armF_lo": -4
+     },
+     "hold": {
+      "type": "tarazu",
+      "part": "armF_lo",
+      "at": [
+       363,
+       520
+      ],
+      "rod": 300,
+      "s": 0.78,
+      "wobble": 10,
+      "left": 0.3,
+      "right": 0.28
+     }
+    },
+    {
+     "rig": "billi_orange",
+     "x": 130,
+     "y": 1560,
+     "s": 0.7,
+     "pose": {
+      "eyes@": "sad",
+      "mouth@": "sad"
+     },
+     "anim": {
+      "head_bob": 8
+     }
+    },
+    {
+     "rig": "billi_grey",
+     "x": 950,
+     "y": 1560,
+     "s": 0.7,
+     "flip": true,
+     "pose": {
+      "eyes@": "sad",
+      "mouth@": "sad"
+     },
+     "anim": {
+      "head_bob": 8
+     }
+    }
+   ]
+  },
+  {
+   "at": [
+    7,
+    1
+   ],
+   "set": "plain",
+   "set_opts": {
+    "color": [
+     226,
+     150,
+     120
+    ],
+    "floor": 1380,
+    "floor_color": [
+     201,
+     143,
+     74
+    ],
+    "stripes": false
+   },
+   "actors": [
+    {
+     "rig": "bandar",
+     "x": 500,
+     "y": 1870,
+     "s": 1.45,
+     "pose": {
+      "eyes@": "happy",
+      "mouth@": "grin",
+      "armF_up": -168,
+      "armF_lo": -4
+     },
+     "anim": {
+      "chew": true
+     },
+     "hold": {
+      "type": "tarazu",
+      "part": "armF_lo",
+      "at": [
+       363,
+       520
+      ],
+      "rod": 300,
+      "s": 0.78,
+      "wobble": 10,
+      "left": [
+       0.3,
+       0.12
+      ],
+      "right": [
+       0.28,
+       0.1
+      ]
+     }
+    },
+    {
+     "rig": "billi_orange",
+     "x": 130,
+     "y": 1560,
+     "s": 0.7,
+     "pose": {
+      "eyes@": "sad",
+      "mouth@": "sad"
+     }
+    },
+    {
+     "rig": "billi_grey",
+     "x": 950,
+     "y": 1560,
+     "s": 0.7,
+     "flip": true,
+     "pose": {
+      "eyes@": "sad",
+      "mouth@": "sad"
+     }
+    }
+   ],
+   "labels": [
+    {
+     "text": "1 GHANTA BAAD...",
+     "x": 540,
+     "y": 250,
+     "size": 64,
+     "color": "ink",
+     "rot": 3
+    }
+   ]
+  },
+  {
+   "at": [
+    7,
+    2
+   ],
+   "note": "EGO balloon",
+   "set": "village",
+   "set_opts": {
+    "tod": 0.7
+   },
+   "camera": {
+    "cx": 540,
+    "cy": 1150,
+    "z": 2.15
+   },
+   "actors": [
+    {
+     "rig": "billi_orange",
+     "x": 400,
+     "y": 1300,
+     "s": 0.62,
+     "flip": true,
+     "pose": {
+      "eyes@": "angry",
+      "mouth@": "neutral"
+     }
+    },
+    {
+     "rig": "billi_grey",
+     "x": 680,
+     "y": 1300,
+     "s": 0.62,
+     "pose": {
+      "eyes@": "angry",
+      "mouth@": "neutral"
+     }
+    }
+   ],
+   "screen_props": [
+    {
+     "type": "ego",
+     "x": 540,
+     "y": 560,
+     "r": [
+      60,
+      160
+     ]
+    }
+   ]
+  },
+  {
+   "at": [
+    7,
+    3
+   ],
+   "set": "village",
+   "set_opts": {
+    "tod": 0.7
+   },
+   "camera": {
+    "cx": 540,
+    "cy": 1150,
+    "z": 2.15
+   },
+   "actors": [
+    {
+     "rig": "billi_orange",
+     "x": 400,
+     "y": 1300,
+     "s": 0.62,
+     "flip": true,
+     "pose": {
+      "eyes@": "angry",
+      "mouth@": "neutral"
+     }
+    },
+    {
+     "rig": "billi_grey",
+     "x": 680,
+     "y": 1300,
+     "s": 0.62,
+     "pose": {
+      "eyes@": "angry",
+      "mouth@": "neutral"
+     }
+    }
+   ],
+   "screen_props": [
+    {
+     "type": "ego",
+     "x": 540,
+     "y": 560,
+     "r": [
+      160,
+      300
+     ]
+    },
+    {
+     "type": "roti",
+     "x": 820,
+     "y": 1160,
+     "r": 14
+    }
+   ],
+   "labels": [
+    {
+     "text": "ROTI",
+     "x": 820,
+     "y": 1240,
+     "size": 44,
+     "color": "ink",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "at": [
+    8,
+    0
+   ],
+   "note": "match cut: two brothers",
+   "set": "room",
+   "actors": [
+    {
+     "rig": "bhai_bada",
+     "x": 330,
+     "y": 1640,
+     "s": 0.85,
+     "flip": true,
+     "pose": {
+      "eyes@": "side",
+      "mouth@": "sad",
+      "brows@": "angry",
+      "armF_up": 30,
+      "armF_lo": -110,
+      "armB_up": -30,
+      "armB_lo": 110
+     },
+     "z": 2
+    },
+    {
+     "rig": "bhai_chhota",
+     "x": 750,
+     "y": 1640,
+     "s": 0.85,
+     "pose": {
+      "eyes@": "side",
+      "mouth@": "sad",
+      "brows@": "angry",
+      "armF_up": 30,
+      "armF_lo": -110,
+      "armB_up": -30,
+      "armB_lo": 110
+     },
+     "z": 2
+    }
+   ],
+   "labels": [
+    {
+     "text": "SAME BILLIYAN",
+     "x": 540,
+     "y": 380,
+     "size": 84
+    }
+   ],
+   "props": [
+    {
+     "type": "sofa",
+     "x": 540,
+     "y": 1560
+    }
+   ]
+  },
+  {
+   "at": [
+    9,
+    0
+   ],
+   "note": "Dadaji ka ghar",
+   "set": "haveli",
+   "set_opts": {
+    "pos": [
+     40,
+     600
+    ],
+    "s": 0.62
+   },
+   "screen_props": [
+    {
+     "type": "photo_frame",
+     "rig": "lakadhara",
+     "x": 540,
+     "y": 470,
+     "pose": {
+      "eyes@": "happy",
+      "mouth@": "smile"
+     },
+     "rig_s": 0.42
+    }
+   ],
+   "labels": [
+    {
+     "text": "DADAJI KA GHAR",
+     "x": 540,
+     "y": 1180,
+     "size": 70,
+     "color": "ink",
+     "rot": 2,
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "at": [
+    9,
+    1
+   ],
+   "note": "MERA! MERA!",
+   "set": "haveli",
+   "actors": [
+    {
+     "rig": "bhai_bada",
+     "x": 200,
+     "y": 1660,
+     "s": 0.8,
+     "pose": {
+      "eyes@": "angry",
+      "mouth@": "open",
+      "brows@": "angry",
+      "armF_up": -100,
+      "armF_lo": -10
+     }
+    },
+    {
+     "rig": "bhai_chhota",
+     "x": 880,
+     "y": 1660,
+     "s": 0.8,
+     "flip": true,
+     "pose": {
+      "eyes@": "angry",
+      "mouth@": "open",
+      "brows@": "angry",
+      "armF_up": -100,
+      "armF_lo": -10
+     }
+    }
+   ],
+   "labels": [
+    {
+     "text": "MERA!",
+     "x": 220,
+     "y": 760,
+     "size": 80,
+     "rot": -6
+    },
+    {
+     "text": "MERA!",
+     "x": 860,
+     "y": 760,
+     "size": 80,
+     "rot": 6,
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "at": [
+    9,
+    2
+   ],
+   "note": "court - the monkey is the lawyer",
+   "set": "court",
+   "actors": [
+    {
+     "rig": "bandar",
+     "x": 540,
+     "y": 1460,
+     "s": 0.9,
+     "pose": {
+      "eyes@": "smug",
+      "mouth@": "grin",
+      "coat@": "lawyer",
+      "armF_up": -150,
+      "armF_lo": -10
+     },
+     "hold": {
+      "type": "tarazu",
+      "part": "armF_lo",
+      "at": [
+       363,
+       500
+      ],
+      "s": 0.45,
+      "wobble": 8
+     }
+    },
+    {
+     "rig": "bhai_bada",
+     "x": 140,
+     "y": 1900,
+     "s": 0.8,
+     "pose": {
+      "eyes@": "angry",
+      "mouth@": "sad",
+      "brows@": "angry",
+      "armF_up": 30,
+      "armF_lo": -110,
+      "armB_up": -30,
+      "armB_lo": 110
+     }
+    },
+    {
+     "rig": "bhai_chhota",
+     "x": 940,
+     "y": 1900,
+     "s": 0.8,
+     "flip": true,
+     "pose": {
+      "eyes@": "angry",
+      "mouth@": "sad",
+      "brows@": "angry",
+      "armF_up": 30,
+      "armF_lo": -110,
+      "armB_up": -30,
+      "armB_lo": 110
+     }
+    }
+   ],
+   "counter": {
+    "from": 1,
+    "to": 10,
+    "prefix": "CASE: ",
+    "suffix": " SAAL",
+    "x": 540,
+    "y": 260,
+    "size": 84,
+    "dur": 0.8
+   }
+  },
+  {
+   "at": [
+    10,
+    0
+   ],
+   "note": "fees",
+   "set": "court",
+   "actors": [
+    {
+     "rig": "bandar",
+     "x": 540,
+     "y": 1460,
+     "s": 0.9,
+     "pose": {
+      "eyes@": "happy",
+      "mouth@": "grin",
+      "coat@": "lawyer",
+      "armF_up": -150,
+      "armF_lo": -10,
+      "armB_up": 60,
+      "armB_lo": 60
+     }
+    },
+    {
+     "rig": "bhai_bada",
+     "x": 140,
+     "y": 1900,
+     "s": 0.8,
+     "pose": {
+      "eyes@": "sad",
+      "mouth@": "sad",
+      "brows@": "sad"
+     }
+    },
+    {
+     "rig": "bhai_chhota",
+     "x": 940,
+     "y": 1900,
+     "s": 0.8,
+     "flip": true,
+     "pose": {
+      "eyes@": "sad",
+      "mouth@": "sad",
+      "brows@": "sad"
+     }
+    }
+   ],
+   "screen_props": [
+    {
+     "type": "money_rain",
+     "src": [
+      540,
+      1500
+     ],
+     "dst": [
+      560,
+      1100
+     ],
+     "n": 10
+    }
+   ],
+   "labels": [
+    {
+     "text": "FEES ₹₹₹",
+     "x": 540,
+     "y": 260,
+     "size": 84,
+     "color": "green"
+    }
+   ]
+  },
+  {
+   "at": [
+    10,
+    1
+   ],
+   "note": "dates",
+   "set": "plain",
+   "set_opts": {
+    "color": [
+     214,
+     196,
+     162
+    ]
+   },
+   "screen_props": [
+    {
+     "type": "calendar",
+     "x": 540,
+     "y": 860,
+     "s": 1.3,
+     "step": 0.11,
+     "items": [
+      "2016",
+      "2017",
+      "2018",
+      "2019",
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025"
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "text": "TAAREEKH PE TAAREEKH",
+     "x": 540,
+     "y": 1380,
+     "size": 70,
+     "rot": 2
+    }
+   ]
+  },
+  {
+   "at": [
+    10,
+    2
+   ],
+   "note": "aur ghar?",
+   "set": "haveli",
+   "labels": [
+    {
+     "text": "?",
+     "x": 540,
+     "y": 380,
+     "size": 220,
+     "rot": 6
+    }
+   ]
+  },
+  {
+   "at": [
+    10,
+    3
+   ],
+   "note": "sold",
+   "set": "haveli",
+   "stamp": {
+    "text": "BIK GAYA",
+    "x": 540,
+    "y": 820,
+    "rot": -10,
+    "fill": true,
+    "size": 100
+   },
+   "sfx": [
+    [
+     "stamp",
+     0.0,
+     0.35
+    ]
+   ]
+  },
+  {
+   "at": [
+    10,
+    4
+   ],
+   "note": "money flows to the monkey",
+   "set": "plain",
+   "set_opts": {
+    "color": [
+     240,
+     214,
+     160
+    ]
+   },
+   "actors": [
+    {
+     "rig": "bandar",
+     "x": 540,
+     "y": 1700,
+     "s": 1.1,
+     "pose": {
+      "eyes@": "happy",
+      "mouth@": "grin",
+      "coat@": "lawyer",
+      "armF_up": -60,
+      "armF_lo": -60,
+      "armB_up": 60,
+      "armB_lo": 60
+     }
+    }
+   ],
+   "screen_props": [
+    {
+     "type": "money_rain",
+     "src": [
+      300,
+      200
+     ],
+     "dst": [
+      540,
+      1100
+     ],
+     "n": 14
+    }
+   ]
+  },
+  {
+   "at": [
+    11,
+    0
+   ],
+   "note": "brothers face each other",
+   "set": "room",
+   "actors": [
+    {
+     "rig": "bhai_bada",
+     "x": 320,
+     "y": 1720,
+     "s": 0.85,
+     "pose": {
+      "eyes@": "sad",
+      "mouth@": "sad",
+      "brows@": "sad"
+     }
+    },
+    {
+     "rig": "bhai_chhota",
+     "x": 760,
+     "y": 1720,
+     "s": 0.85,
+     "flip": true,
+     "pose": {
+      "eyes@": "sad",
+      "mouth@": "sad",
+      "brows@": "sad"
+     }
+    }
+   ]
+  },
+  {
+   "at": [
+    11,
+    1
+   ],
+   "note": "they turn away - a wall grows",
+   "set": "room",
+   "actors": [
+    {
+     "rig": "bhai_bada",
+     "x": 320,
+     "y": 1720,
+     "s": 0.85,
+     "flip": true,
+     "pose": {
+      "eyes@": "side",
+      "mouth@": "sad",
+      "brows@": "angry",
+      "armF_up": 30,
+      "armF_lo": -110,
+      "armB_up": -30,
+      "armB_lo": 110
+     }
+    },
+    {
+     "rig": "bhai_chhota",
+     "x": 760,
+     "y": 1720,
+     "s": 0.85,
+     "pose": {
+      "eyes@": "side",
+      "mouth@": "sad",
+      "brows@": "angry",
+      "armF_up": 30,
+      "armF_lo": -110,
+      "armB_up": -30,
+      "armB_lo": 110
+     }
+    }
+   ],
+   "screen_props": [
+    {
+     "type": "rect",
+     "x": 530,
+     "y": [
+      1700,
+      400
+     ],
+     "w": 20,
+     "h": 1300,
+     "color": [
+      150,
+      110,
+      80
+     ]
+    }
+   ]
+  },
+  {
+   "at": [
+    11,
+    2
+   ],
+   "note": "tab bandar",
+   "set": "room",
+   "actors": [
+    {
+     "rig": "bhai_bada",
+     "x": 320,
+     "y": 1720,
+     "s": 0.85,
+     "flip": true,
+     "pose": {
+      "eyes@": "side",
+      "mouth@": "sad",
+      "brows@": "angry"
+     }
+    },
+    {
+     "rig": "bhai_chhota",
+     "x": 760,
+     "y": 1720,
+     "s": 0.85,
+     "pose": {
+      "eyes@": "side",
+      "mouth@": "sad",
+      "brows@": "angry"
+     }
+    },
+    {
+     "rig": "bandar",
+     "x": 540,
+     "y": 1640,
+     "s": 0.95,
+     "enter": "rise",
+     "pose": {
+      "eyes@": "smug",
+      "mouth@": "grin",
+      "coat@": "lawyer",
+      "armF_up": -40,
+      "armF_lo": -40
+     }
+    }
+   ]
+  },
+  {
+   "at": [
+    11,
+    3
+   ],
+   "note": "tarazu uthata hai",
+   "set": "room",
+   "actors": [
+    {
+     "rig": "bhai_bada",
+     "x": 320,
+     "y": 1720,
+     "s": 0.85,
+     "flip": true,
+     "pose": {
+      "eyes@": "side",
+      "mouth@": "sad",
+      "brows@": "angry"
+     }
+    },
+    {
+     "rig": "bhai_chhota",
+     "x": 760,
+     "y": 1720,
+     "s": 0.85,
+     "pose": {
+      "eyes@": "side",
+      "mouth@": "sad",
+      "brows@": "angry"
+     }
+    },
+    {
+     "rig": "bandar",
+     "x": 540,
+     "y": 1640,
+     "s": 0.95,
+     "pose": {
+      "eyes@": "smug",
+      "mouth@": "grin",
+      "coat@": "lawyer",
+      "armF_up": -150,
+      "armF_lo": -10
+     },
+     "hold": {
+      "type": "tarazu",
+      "part": "armF_lo",
+      "at": [
+       363,
+       500
+      ],
+      "s": 0.5,
+      "wobble": 8
+     }
+    }
+   ],
+   "screen_props": [
+    {
+     "type": "aura",
+     "x": 640,
+     "y": 760,
+     "r": 260,
+     "a": 0.8
+    }
+   ]
+  },
+  {
+   "at": [
+    12,
+    0
+   ],
+   "note": "share the roti",
+   "set": "village",
+   "camera": {
+    "cx": 540,
+    "cy": 1150,
+    "z": 2.25
+   },
+   "actors": [
+    {
+     "rig": "billi_orange",
+     "x": 440,
+     "y": 1300,
+     "s": 0.62,
+     "pose": {
+      "eyes@": "happy",
+      "mouth@": "neutral"
+     }
+    },
+    {
+     "rig": "billi_grey",
+     "x": 640,
+     "y": 1300,
+     "s": 0.62,
+     "flip": true,
+     "pose": {
+      "eyes@": "happy",
+      "mouth@": "neutral"
+     }
+    }
+   ],
+   "props": [
+    {
+     "type": "roti",
+     "x": 470,
+     "y": 1160,
+     "r": 50,
+     "frac": 0.5,
+     "start": 180,
+     "z": 2
+    },
+    {
+     "type": "roti",
+     "x": 610,
+     "y": 1160,
+     "r": 50,
+     "frac": 0.5,
+     "start": 0,
+     "z": 2
+    }
+   ],
+   "screen_props": [
+    {
+     "type": "hearts",
+     "x": 540,
+     "y": 700
+    }
+   ]
+  },
+  {
+   "at": [
+    12,
+    1
+   ],
+   "note": "warna...",
+   "set": "village",
+   "camera": {
+    "cx": 900,
+    "cy": 1150,
+    "z": 2.35
+   },
+   "actors": [
+    {
+     "rig": "billi_orange",
+     "x": 560,
+     "y": 1300,
+     "s": 0.55,
+     "pose": {
+      "eyes@": "happy"
+     }
+    },
+    {
+     "rig": "billi_grey",
+     "x": 740,
+     "y": 1300,
+     "s": 0.55,
+     "flip": true,
+     "pose": {
+      "eyes@": "happy"
+     }
+    },
+    {
+     "rig": "bandar",
+     "x": 1150,
+     "y": 1320,
+     "s": 0.75,
+     "pose": {
+      "eyes@": "side",
+      "mouth@": "grin",
+      "armF_up": -40,
+      "armF_lo": -60
+     }
+    }
+   ]
+  },
+  {
+   "at": [
+    12,
+    2
+   ],
+   "set": "village",
+   "camera": {
+    "cx": 900,
+    "cy": 1150,
+    "z": 2.35
+   },
+   "actors": [
+    {
+     "rig": "billi_orange",
+     "x": 560,
+     "y": 1300,
+     "s": 0.55,
+     "pose": {
+      "eyes@": "happy"
+     }
+    },
+    {
+     "rig": "billi_grey",
+     "x": 740,
+     "y": 1300,
+     "s": 0.55,
+     "flip": true,
+     "pose": {
+      "eyes@": "happy"
+     }
+    },
+    {
+     "rig": "bandar",
+     "x": 1000,
+     "y": 1320,
+     "s": 0.75,
+     "pose": {
+      "eyes@": "smug",
+      "mouth@": "grin",
+      "armF_up": -40,
+      "armF_lo": -60
+     }
+    }
+   ],
+   "labels": [
+    {
+     "text": "NAPKIN READY",
+     "x": 540,
+     "y": 520,
+     "size": 70,
+     "color": "ink",
+     "rot": -4
+    }
+   ]
+  },
+  {
+   "at": [
+    13,
+    0
+   ],
+   "note": "CTA background: the last samosa",
+   "set": "room",
+   "actors": [
+    {
+     "rig": "bhai_bada",
+     "x": 330,
+     "y": 1640,
+     "s": 0.85,
+     "flip": true,
+     "pose": {
+      "eyes@": "happy",
+      "mouth@": "grin",
+      "armF_up": -40,
+      "armF_lo": -90
+     },
+     "z": 2
+    },
+    {
+     "rig": "bhai_chhota",
+     "x": 760,
+     "y": 1640,
+     "s": 0.85,
+     "pose": {
+      "eyes@": "angry",
+      "mouth@": "open",
+      "brows@": "angry"
+     },
+     "z": 2
+    }
+   ],
+   "labels": [
+    {
+     "text": "AAKHRI SAMOSA",
+     "x": 540,
+     "y": 420,
+     "size": 76
+    }
+   ],
+   "props": [
+    {
+     "type": "sofa",
+     "x": 540,
+     "y": 1560
+    },
+    {
+     "type": "rect",
+     "x": 300,
+     "y": 1180,
+     "w": 260,
+     "h": 40,
+     "color": [
+      250,
+      248,
+      242
+     ]
+    },
+    {
+     "type": "samosa",
+     "x": 430,
+     "y": 1150,
+     "s": 0.9
+    }
+   ]
+  }
+ ]
+}
